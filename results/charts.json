@@ -159,82 +159,82 @@
   "6.8.0-149-generic fetch-thrash": [
    {
     "t": 1,
-    "mbps": 16.13,
+    "mbps": 16.84,
     "clamped": 0.0
    },
    {
     "t": 2,
-    "mbps": 15.82,
+    "mbps": 14.47,
     "clamped": 0.0
    },
    {
     "t": 3,
-    "mbps": 9.56,
+    "mbps": 10.73,
     "clamped": 0.0
    },
    {
     "t": 4,
-    "mbps": 16.51,
+    "mbps": 15.55,
     "clamped": 0.0
    },
    {
     "t": 5,
-    "mbps": 6.88,
+    "mbps": 6.68,
     "clamped": 0.0
    },
    {
     "t": 6,
-    "mbps": 10.14,
+    "mbps": 9.75,
     "clamped": 0.0
    },
    {
     "t": 7,
-    "mbps": 8.01,
+    "mbps": 7.87,
     "clamped": 0.0
    },
    {
     "t": 8,
-    "mbps": 8.7,
+    "mbps": 10.1,
     "clamped": 0.0
    },
    {
     "t": 9,
-    "mbps": 14.37,
+    "mbps": 14.43,
     "clamped": 0.0
    },
    {
     "t": 10,
-    "mbps": 16.99,
+    "mbps": 16.82,
     "clamped": 0.0
    },
    {
     "t": 11,
-    "mbps": 14.48,
+    "mbps": 13.47,
     "clamped": 0.0
    },
    {
     "t": 12,
-    "mbps": 16.94,
+    "mbps": 18.18,
     "clamped": 0.0
    },
    {
     "t": 13,
-    "mbps": 12.46,
+    "mbps": 11.54,
     "clamped": 0.0
    },
    {
     "t": 14,
-    "mbps": 12.57,
+    "mbps": 13.03,
     "clamped": 0.0
    },
    {
     "t": 15,
-    "mbps": 8.02,
+    "mbps": 6.89,
     "clamped": 0.3
    },
    {
     "t": 16,
-    "mbps": 0.27,
+    "mbps": 0.26,
     "clamped": 1.0
    },
    {
@@ -249,27 +249,27 @@
    },
    {
     "t": 19,
-    "mbps": 0.26,
-    "clamped": 1.0
-   },
-   {
-    "t": 20,
-    "mbps": 0.28,
-    "clamped": 1.0
-   },
-   {
-    "t": 21,
     "mbps": 0.27,
     "clamped": 1.0
    },
    {
+    "t": 20,
+    "mbps": 0.27,
+    "clamped": 1.0
+   },
+   {
+    "t": 21,
+    "mbps": 0.28,
+    "clamped": 1.0
+   },
+   {
     "t": 22,
-    "mbps": 0.26,
+    "mbps": 0.27,
     "clamped": 1.0
    },
    {
     "t": 23,
-    "mbps": 0.28,
+    "mbps": 0.27,
     "clamped": 1.0
    },
    {
@@ -279,7 +279,7 @@
    },
    {
     "t": 25,
-    "mbps": 0.27,
+    "mbps": 0.28,
     "clamped": 1.0
    },
    {
@@ -294,7 +294,7 @@
    },
    {
     "t": 28,
-    "mbps": 0.28,
+    "mbps": 0.27,
     "clamped": 1.0
    },
    {
@@ -314,12 +314,12 @@
    },
    {
     "t": 32,
-    "mbps": 0.3,
+    "mbps": 0.31,
     "clamped": 1.0
    },
    {
     "t": 33,
-    "mbps": 0.26,
+    "mbps": 0.27,
     "clamped": 1.0
    },
    {
@@ -379,99 +379,94 @@
    },
    {
     "t": 45,
-    "mbps": 0.33,
+    "mbps": 0.66,
     "clamped": 0.9
    },
    {
     "t": 46,
-    "mbps": 13.87,
+    "mbps": 14.31,
     "clamped": 0.0
    },
    {
     "t": 47,
-    "mbps": 12.16,
+    "mbps": 14.8,
     "clamped": 0.0
    },
    {
     "t": 48,
-    "mbps": 20.63,
+    "mbps": 17.74,
     "clamped": 0.0
    },
    {
     "t": 49,
-    "mbps": 16.77,
+    "mbps": 16.64,
     "clamped": 0.0
    },
    {
     "t": 50,
-    "mbps": 13.33,
+    "mbps": 13.18,
     "clamped": 0.0
    },
    {
     "t": 51,
-    "mbps": 9.89,
+    "mbps": 11.04,
     "clamped": 0.0
    },
    {
     "t": 52,
-    "mbps": 10.69,
+    "mbps": 10.74,
     "clamped": 0.0
    },
    {
     "t": 53,
-    "mbps": 13.52,
+    "mbps": 13.05,
     "clamped": 0.0
    },
    {
     "t": 54,
-    "mbps": 12.29,
+    "mbps": 11.71,
     "clamped": 0.0
    },
    {
     "t": 55,
-    "mbps": 10.31,
+    "mbps": 10.81,
     "clamped": 0.0
    },
    {
     "t": 56,
-    "mbps": 5.44,
+    "mbps": 4.97,
     "clamped": 0.0
    },
    {
     "t": 57,
-    "mbps": 8.76,
+    "mbps": 8.56,
     "clamped": 0.0
    },
    {
     "t": 58,
-    "mbps": 3.52,
+    "mbps": 3.5,
     "clamped": 0.0
    },
    {
     "t": 59,
-    "mbps": 7.85,
-    "clamped": 0.0
-   },
-   {
-    "t": 60,
-    "mbps": 4.63,
+    "mbps": 8.17,
     "clamped": 0.0
    }
   ],
   "6.8.0-149-generic fetch-nochurn": [
    {
     "t": 1,
-    "mbps": 17.3,
+    "mbps": 16.89,
     "clamped": 0.0
    },
    {
     "t": 2,
-    "mbps": 16.87,
+    "mbps": 17.37,
     "clamped": 0.0
    },
    {
     "t": 3,
-    "mbps": 17.06,
+    "mbps": 18.11,
     "clamped": 0.0
    },
    {
@@ -481,37 +476,37 @@
    },
    {
     "t": 5,
-    "mbps": 19.52,
+    "mbps": 18.9,
     "clamped": 0.0
    },
    {
     "t": 6,
-    "mbps": 14.29,
+    "mbps": 15.14,
     "clamped": 0.0
    },
    {
     "t": 7,
-    "mbps": 11.54,
+    "mbps": 10.16,
     "clamped": 0.0
    },
    {
     "t": 8,
-    "mbps": 13.46,
+    "mbps": 14.59,
     "clamped": 0.0
    },
    {
     "t": 9,
-    "mbps": 16.57,
+    "mbps": 16.54,
     "clamped": 0.0
    },
    {
     "t": 10,
-    "mbps": 16.77,
+    "mbps": 16.1,
     "clamped": 0.0
    },
    {
     "t": 11,
-    "mbps": 16.72,
+    "mbps": 16.37,
     "clamped": 0.0
    },
    {
@@ -521,621 +516,611 @@
    },
    {
     "t": 13,
-    "mbps": 14.04,
+    "mbps": 15.25,
     "clamped": 0.0
    },
    {
     "t": 14,
-    "mbps": 16.89,
+    "mbps": 18.07,
     "clamped": 0.0
    },
    {
     "t": 15,
-    "mbps": 12.41,
+    "mbps": 10.95,
     "clamped": 0.0
    },
    {
     "t": 16,
-    "mbps": 14.97,
+    "mbps": 14.79,
     "clamped": 0.0
    },
    {
     "t": 17,
-    "mbps": 14.31,
+    "mbps": 14.88,
     "clamped": 0.0
    },
    {
     "t": 18,
-    "mbps": 17.75,
+    "mbps": 18.41,
     "clamped": 0.0
    },
    {
     "t": 19,
-    "mbps": 7.73,
+    "mbps": 8.76,
     "clamped": 0.0
    },
    {
     "t": 20,
-    "mbps": 20.68,
+    "mbps": 18.09,
     "clamped": 0.0
    },
    {
     "t": 21,
-    "mbps": 16.73,
-    "clamped": 0.0
-   },
-   {
-    "t": 22,
-    "mbps": 16.99,
-    "clamped": 0.0
-   },
-   {
-    "t": 23,
-    "mbps": 17.46,
-    "clamped": 0.0
-   },
-   {
-    "t": 24,
     "mbps": 16.41,
     "clamped": 0.0
    },
    {
+    "t": 22,
+    "mbps": 18.73,
+    "clamped": 0.0
+   },
+   {
+    "t": 23,
+    "mbps": 17.68,
+    "clamped": 0.0
+   },
+   {
+    "t": 24,
+    "mbps": 14.77,
+    "clamped": 0.0
+   },
+   {
     "t": 25,
-    "mbps": 12.09,
+    "mbps": 11.69,
     "clamped": 0.0
    },
    {
     "t": 26,
-    "mbps": 12.57,
+    "mbps": 13.25,
     "clamped": 0.0
    },
    {
     "t": 27,
-    "mbps": 16.83,
+    "mbps": 17.22,
     "clamped": 0.0
    },
    {
     "t": 28,
-    "mbps": 19.11,
+    "mbps": 18.9,
     "clamped": 0.0
    },
    {
     "t": 29,
-    "mbps": 18.51,
+    "mbps": 17.28,
     "clamped": 0.0
    },
    {
     "t": 30,
-    "mbps": 10.63,
+    "mbps": 11.97,
     "clamped": 0.0
    },
    {
     "t": 31,
-    "mbps": 9.59,
+    "mbps": 8.62,
     "clamped": 0.0
    },
    {
     "t": 32,
-    "mbps": 13.33,
+    "mbps": 13.08,
     "clamped": 0.0
    },
    {
     "t": 33,
-    "mbps": 13.12,
+    "mbps": 13.56,
     "clamped": 0.0
    },
    {
     "t": 34,
-    "mbps": 12.13,
+    "mbps": 12.19,
     "clamped": 0.0
    },
    {
     "t": 35,
-    "mbps": 13.11,
+    "mbps": 15.72,
     "clamped": 0.0
    },
    {
     "t": 36,
-    "mbps": 17.61,
+    "mbps": 16.41,
     "clamped": 0.0
    },
    {
     "t": 37,
-    "mbps": 6.35,
+    "mbps": 4.52,
     "clamped": 0.0
    },
    {
     "t": 38,
-    "mbps": 6.54,
+    "mbps": 6.63,
     "clamped": 0.0
    },
    {
     "t": 39,
-    "mbps": 11.01,
+    "mbps": 12.49,
     "clamped": 0.0
    },
    {
     "t": 40,
-    "mbps": 8.99,
+    "mbps": 10.19,
     "clamped": 0.0
    },
    {
     "t": 41,
-    "mbps": 19.02,
+    "mbps": 16.8,
     "clamped": 0.0
    },
    {
     "t": 42,
-    "mbps": 17.95,
+    "mbps": 17.24,
     "clamped": 0.0
    },
    {
     "t": 43,
-    "mbps": 8.63,
+    "mbps": 10.36,
     "clamped": 0.0
    },
    {
     "t": 44,
-    "mbps": 17.36,
+    "mbps": 17.95,
     "clamped": 0.0
    },
    {
     "t": 45,
-    "mbps": 11.95,
+    "mbps": 11.04,
     "clamped": 0.0
    },
    {
     "t": 46,
-    "mbps": 19.75,
+    "mbps": 18.97,
     "clamped": 0.0
    },
    {
     "t": 47,
-    "mbps": 17.83,
+    "mbps": 17.58,
     "clamped": 0.0
    },
    {
     "t": 48,
-    "mbps": 14.08,
+    "mbps": 13.98,
     "clamped": 0.0
    },
    {
     "t": 49,
-    "mbps": 11.45,
+    "mbps": 13.99,
     "clamped": 0.0
    },
    {
     "t": 50,
-    "mbps": 16.39,
+    "mbps": 13.47,
     "clamped": 0.0
    },
    {
     "t": 51,
-    "mbps": 12.93,
+    "mbps": 13.84,
     "clamped": 0.0
    },
    {
     "t": 52,
-    "mbps": 12.95,
+    "mbps": 12.3,
     "clamped": 0.0
    },
    {
     "t": 53,
-    "mbps": 11.93,
+    "mbps": 13.31,
     "clamped": 0.0
    },
    {
     "t": 54,
-    "mbps": 16.86,
+    "mbps": 16.85,
     "clamped": 0.0
    },
    {
     "t": 55,
-    "mbps": 8.32,
+    "mbps": 7.03,
     "clamped": 0.0
    },
    {
     "t": 56,
-    "mbps": 8.31,
+    "mbps": 8.14,
     "clamped": 0.0
    },
    {
     "t": 57,
-    "mbps": 16.82,
+    "mbps": 17.1,
     "clamped": 0.0
    },
    {
     "t": 58,
-    "mbps": 6.59,
+    "mbps": 6.34,
     "clamped": 0.0
    },
    {
     "t": 59,
-    "mbps": 10.22,
-    "clamped": 0.0
-   },
-   {
-    "t": 60,
-    "mbps": 4.76,
+    "mbps": 10.95,
     "clamped": 0.0
    }
   ],
   "6.8.0-149-generic fetch-write-nolimit": [
    {
     "t": 1,
-    "mbps": 12.06,
+    "mbps": 11.83,
     "clamped": 0.0
    },
    {
     "t": 2,
-    "mbps": 16.98,
-    "clamped": 0.0
-   },
-   {
-    "t": 3,
-    "mbps": 12.03,
-    "clamped": 0.0
-   },
-   {
-    "t": 4,
-    "mbps": 12.6,
-    "clamped": 0.0
-   },
-   {
-    "t": 5,
     "mbps": 16.91,
     "clamped": 0.0
    },
    {
+    "t": 3,
+    "mbps": 10.98,
+    "clamped": 0.0
+   },
+   {
+    "t": 4,
+    "mbps": 12.7,
+    "clamped": 0.0
+   },
+   {
+    "t": 5,
+    "mbps": 17.6,
+    "clamped": 0.0
+   },
+   {
     "t": 6,
-    "mbps": 16.67,
+    "mbps": 16.66,
     "clamped": 0.0
    },
    {
     "t": 7,
-    "mbps": 17.24,
+    "mbps": 18.77,
     "clamped": 0.0
    },
    {
     "t": 8,
-    "mbps": 16.56,
+    "mbps": 17.43,
     "clamped": 0.0
    },
    {
     "t": 9,
-    "mbps": 20.67,
+    "mbps": 17.45,
     "clamped": 0.0
    },
    {
     "t": 10,
-    "mbps": 16.87,
+    "mbps": 17.76,
     "clamped": 0.0
    },
    {
     "t": 11,
-    "mbps": 15.27,
+    "mbps": 15.17,
     "clamped": 0.0
    },
    {
     "t": 12,
-    "mbps": 11.38,
+    "mbps": 12.15,
     "clamped": 0.0
    },
    {
     "t": 13,
-    "mbps": 19.41,
+    "mbps": 17.96,
     "clamped": 0.0
    },
    {
     "t": 14,
-    "mbps": 17.15,
+    "mbps": 18.17,
     "clamped": 0.0
    },
    {
     "t": 15,
-    "mbps": 13.22,
+    "mbps": 12.12,
     "clamped": 0.0
    },
    {
     "t": 16,
-    "mbps": 11.69,
+    "mbps": 12.78,
     "clamped": 0.0
    },
    {
     "t": 17,
-    "mbps": 8.4,
+    "mbps": 10.68,
     "clamped": 0.0
    },
    {
     "t": 18,
-    "mbps": 17.71,
+    "mbps": 14.55,
     "clamped": 0.0
    },
    {
     "t": 19,
-    "mbps": 8.04,
+    "mbps": 8.48,
     "clamped": 0.0
    },
    {
     "t": 20,
-    "mbps": 16.14,
+    "mbps": 16.06,
     "clamped": 0.0
    },
    {
     "t": 21,
-    "mbps": 16.75,
+    "mbps": 16.48,
     "clamped": 0.0
    },
    {
     "t": 22,
-    "mbps": 14.58,
+    "mbps": 14.65,
     "clamped": 0.0
    },
    {
     "t": 23,
-    "mbps": 15.11,
+    "mbps": 17.15,
     "clamped": 0.0
    },
    {
     "t": 24,
-    "mbps": 12.64,
+    "mbps": 13.21,
     "clamped": 0.0
    },
    {
     "t": 25,
-    "mbps": 17.35,
+    "mbps": 14.78,
     "clamped": 0.0
    },
    {
     "t": 26,
-    "mbps": 7.55,
+    "mbps": 8.28,
     "clamped": 0.0
    },
    {
     "t": 27,
-    "mbps": 10.13,
+    "mbps": 9.11,
     "clamped": 0.0
    },
    {
     "t": 28,
-    "mbps": 9.12,
+    "mbps": 9.14,
     "clamped": 0.0
    },
    {
     "t": 29,
-    "mbps": 10.14,
+    "mbps": 13.17,
     "clamped": 0.0
    },
    {
     "t": 30,
-    "mbps": 17.4,
+    "mbps": 14.33,
     "clamped": 0.0
    },
    {
     "t": 31,
-    "mbps": 8.43,
+    "mbps": 8.32,
     "clamped": 0.0
    },
    {
     "t": 32,
-    "mbps": 3.93,
+    "mbps": 6.78,
     "clamped": 0.0
    },
    {
     "t": 33,
-    "mbps": 13.64,
+    "mbps": 11.08,
     "clamped": 0.0
    },
    {
     "t": 34,
-    "mbps": 11.11,
+    "mbps": 14.01,
     "clamped": 0.0
    },
    {
     "t": 35,
-    "mbps": 15.24,
+    "mbps": 12.58,
     "clamped": 0.0
    },
    {
     "t": 36,
-    "mbps": 11.93,
+    "mbps": 12.53,
     "clamped": 0.0
    },
    {
     "t": 37,
-    "mbps": 14.76,
+    "mbps": 15.24,
     "clamped": 0.0
    },
    {
     "t": 38,
-    "mbps": 7.23,
+    "mbps": 5.71,
     "clamped": 0.0
    },
    {
     "t": 39,
-    "mbps": 9.38,
+    "mbps": 9.1,
     "clamped": 0.0
    },
    {
     "t": 40,
-    "mbps": 13.75,
+    "mbps": 15.8,
     "clamped": 0.0
    },
    {
     "t": 41,
-    "mbps": 12.93,
+    "mbps": 11.22,
     "clamped": 0.0
    },
    {
     "t": 42,
-    "mbps": 11.69,
+    "mbps": 13.78,
     "clamped": 0.0
    },
    {
     "t": 43,
-    "mbps": 9.96,
+    "mbps": 7.69,
     "clamped": 0.0
    },
    {
     "t": 44,
-    "mbps": 10.55,
+    "mbps": 11.37,
     "clamped": 0.0
    },
    {
     "t": 45,
-    "mbps": 16.72,
+    "mbps": 16.66,
     "clamped": 0.0
    },
    {
     "t": 46,
-    "mbps": 19.36,
+    "mbps": 19.44,
     "clamped": 0.0
    },
    {
     "t": 47,
-    "mbps": 18.32,
+    "mbps": 18.2,
     "clamped": 0.0
    },
    {
     "t": 48,
-    "mbps": 17.09,
+    "mbps": 17.53,
     "clamped": 0.0
    },
    {
     "t": 49,
-    "mbps": 16.72,
+    "mbps": 18.78,
     "clamped": 0.0
    },
    {
     "t": 50,
-    "mbps": 21.04,
+    "mbps": 20.27,
     "clamped": 0.0
    },
    {
     "t": 51,
-    "mbps": 16.61,
+    "mbps": 17.47,
     "clamped": 0.0
    },
    {
     "t": 52,
-    "mbps": 21.16,
+    "mbps": 19.78,
     "clamped": 0.0
    },
    {
     "t": 53,
-    "mbps": 16.75,
+    "mbps": 15.98,
     "clamped": 0.0
    },
    {
     "t": 54,
-    "mbps": 16.95,
+    "mbps": 18.06,
     "clamped": 0.0
    },
    {
     "t": 55,
-    "mbps": 17.61,
+    "mbps": 17.08,
     "clamped": 0.0
    },
    {
     "t": 56,
-    "mbps": 15.73,
+    "mbps": 13.88,
     "clamped": 0.0
    },
    {
     "t": 57,
-    "mbps": 4.54,
+    "mbps": 7.48,
     "clamped": 0.0
    },
    {
     "t": 58,
-    "mbps": 20.35,
+    "mbps": 17.53,
     "clamped": 0.0
    },
    {
     "t": 59,
-    "mbps": 12.77,
-    "clamped": 0.0
-   },
-   {
-    "t": 60,
-    "mbps": 5.17,
+    "mbps": 14.55,
     "clamped": 0.0
    }
   ],
   "7.0.0-43-generic fetch-thrash": [
    {
     "t": 1,
-    "mbps": 17.69,
+    "mbps": 17.81,
     "clamped": 0.0
    },
    {
     "t": 2,
-    "mbps": 20.07,
+    "mbps": 19.95,
     "clamped": 0.0
    },
    {
     "t": 3,
-    "mbps": 16.86,
+    "mbps": 16.92,
     "clamped": 0.0
    },
    {
     "t": 4,
-    "mbps": 16.68,
+    "mbps": 16.61,
     "clamped": 0.0
    },
    {
     "t": 5,
-    "mbps": 6.57,
+    "mbps": 6.64,
     "clamped": 0.0
    },
    {
     "t": 6,
-    "mbps": 15.82,
+    "mbps": 15.76,
     "clamped": 0.0
    },
    {
     "t": 7,
-    "mbps": 15.38,
+    "mbps": 15.39,
     "clamped": 0.0
    },
    {
     "t": 8,
-    "mbps": 19.9,
+    "mbps": 19.92,
     "clamped": 0.0
    },
    {
     "t": 9,
-    "mbps": 17.97,
+    "mbps": 18.0,
     "clamped": 0.0
    },
    {
     "t": 10,
-    "mbps": 16.66,
+    "mbps": 16.6,
     "clamped": 0.0
    },
    {
     "t": 11,
-    "mbps": 14.96,
+    "mbps": 15.01,
     "clamped": 0.0
    },
    {
     "t": 12,
-    "mbps": 18.62,
+    "mbps": 18.61,
     "clamped": 0.0
    },
    {
     "t": 13,
-    "mbps": 17.18,
+    "mbps": 19.18,
     "clamped": 0.0
    },
    {
     "t": 14,
-    "mbps": 20.72,
+    "mbps": 18.69,
     "clamped": 0.0
    },
    {
     "t": 15,
-    "mbps": 6.34,
+    "mbps": 6.3,
     "clamped": 0.6
    },
    {
@@ -1195,7 +1180,7 @@
    },
    {
     "t": 27,
-    "mbps": 0.29,
+    "mbps": 0.3,
     "clamped": 1.0
    },
    {
@@ -1235,7 +1220,7 @@
    },
    {
     "t": 35,
-    "mbps": 0.29,
+    "mbps": 0.3,
     "clamped": 1.0
    },
    {
@@ -1275,7 +1260,7 @@
    },
    {
     "t": 43,
-    "mbps": 0.29,
+    "mbps": 0.3,
     "clamped": 1.0
    },
    {
@@ -1290,8 +1275,8 @@
    },
    {
     "t": 46,
-    "mbps": 14.05,
-    "clamped": 0.125
+    "mbps": 14.13,
+    "clamped": 0.12
    },
    {
     "t": 47,
@@ -1305,42 +1290,42 @@
    },
    {
     "t": 49,
-    "mbps": 20.43,
+    "mbps": 20.38,
     "clamped": 0.0
    },
    {
     "t": 50,
-    "mbps": 17.57,
+    "mbps": 17.71,
     "clamped": 0.0
    },
    {
     "t": 51,
-    "mbps": 16.49,
+    "mbps": 16.34,
     "clamped": 0.0
    },
    {
     "t": 52,
-    "mbps": 18.62,
+    "mbps": 18.7,
     "clamped": 0.0
    },
    {
     "t": 53,
-    "mbps": 16.21,
+    "mbps": 16.13,
     "clamped": 0.0
    },
    {
     "t": 54,
-    "mbps": 15.52,
+    "mbps": 15.53,
     "clamped": 0.0
    },
    {
     "t": 55,
-    "mbps": 20.46,
+    "mbps": 20.44,
     "clamped": 0.0
    },
    {
     "t": 56,
-    "mbps": 18.1,
+    "mbps": 18.22,
     "clamped": 0.0
    },
    {
@@ -1350,531 +1335,521 @@
    },
    {
     "t": 58,
-    "mbps": 20.88,
+    "mbps": 20.77,
     "clamped": 0.0
    },
    {
     "t": 59,
     "mbps": 20.34,
     "clamped": 0.0
-   },
-   {
-    "t": 60,
-    "mbps": 2.45,
-    "clamped": 0.0
    }
   ],
   "7.0.0-43-generic fetch-nochurn": [
    {
     "t": 1,
-    "mbps": 16.89,
+    "mbps": 17.21,
     "clamped": 0.0
    },
    {
     "t": 2,
-    "mbps": 17.18,
+    "mbps": 17.52,
     "clamped": 0.0
    },
    {
     "t": 3,
-    "mbps": 19.75,
+    "mbps": 19.34,
     "clamped": 0.0
    },
    {
     "t": 4,
-    "mbps": 9.21,
+    "mbps": 9.57,
     "clamped": 0.0
    },
    {
     "t": 5,
-    "mbps": 18.04,
+    "mbps": 18.44,
     "clamped": 0.0
    },
    {
     "t": 6,
-    "mbps": 9.95,
+    "mbps": 9.19,
     "clamped": 0.0
    },
    {
     "t": 7,
-    "mbps": 15.5,
+    "mbps": 16.16,
     "clamped": 0.0
    },
    {
     "t": 8,
-    "mbps": 18.87,
+    "mbps": 18.12,
     "clamped": 0.0
    },
    {
     "t": 9,
-    "mbps": 17.46,
-    "clamped": 0.0
-   },
-   {
-    "t": 10,
-    "mbps": 16.98,
-    "clamped": 0.0
-   },
-   {
-    "t": 11,
-    "mbps": 20.6,
-    "clamped": 0.0
-   },
-   {
-    "t": 12,
     "mbps": 18.36,
     "clamped": 0.0
    },
    {
+    "t": 10,
+    "mbps": 18.62,
+    "clamped": 0.0
+   },
+   {
+    "t": 11,
+    "mbps": 18.13,
+    "clamped": 0.0
+   },
+   {
+    "t": 12,
+    "mbps": 19.05,
+    "clamped": 0.0
+   },
+   {
     "t": 13,
-    "mbps": 13.32,
+    "mbps": 12.8,
     "clamped": 0.0
    },
    {
     "t": 14,
-    "mbps": 16.05,
+    "mbps": 16.54,
     "clamped": 0.0
    },
    {
     "t": 15,
-    "mbps": 19.17,
+    "mbps": 18.31,
     "clamped": 0.0
    },
    {
     "t": 16,
-    "mbps": 17.43,
+    "mbps": 18.72,
     "clamped": 0.0
    },
    {
     "t": 17,
-    "mbps": 20.54,
+    "mbps": 19.28,
     "clamped": 0.0
    },
    {
     "t": 18,
-    "mbps": 18.35,
+    "mbps": 19.17,
     "clamped": 0.0
    },
    {
     "t": 19,
-    "mbps": 19.42,
+    "mbps": 19.03,
     "clamped": 0.0
    },
    {
     "t": 20,
-    "mbps": 20.19,
+    "mbps": 19.95,
     "clamped": 0.0
    },
    {
     "t": 21,
-    "mbps": 13.42,
+    "mbps": 13.65,
     "clamped": 0.0
    },
    {
     "t": 22,
-    "mbps": 18.35,
+    "mbps": 18.77,
     "clamped": 0.0
    },
    {
     "t": 23,
-    "mbps": 15.69,
+    "mbps": 16.08,
     "clamped": 0.0
    },
    {
     "t": 24,
-    "mbps": 12.04,
+    "mbps": 11.32,
     "clamped": 0.0
    },
    {
     "t": 25,
-    "mbps": 18.57,
+    "mbps": 18.84,
     "clamped": 0.0
    },
    {
     "t": 26,
-    "mbps": 19.18,
+    "mbps": 18.96,
     "clamped": 0.0
    },
    {
     "t": 27,
-    "mbps": 16.95,
+    "mbps": 19.08,
     "clamped": 0.0
    },
    {
     "t": 28,
-    "mbps": 20.95,
+    "mbps": 19.21,
     "clamped": 0.0
    },
    {
     "t": 29,
-    "mbps": 19.69,
+    "mbps": 19.05,
     "clamped": 0.0
    },
    {
     "t": 30,
-    "mbps": 18.01,
+    "mbps": 18.26,
     "clamped": 0.0
    },
    {
     "t": 31,
-    "mbps": 17.43,
+    "mbps": 18.03,
     "clamped": 0.0
    },
    {
     "t": 32,
-    "mbps": 12.57,
+    "mbps": 13.78,
     "clamped": 0.0
    },
    {
     "t": 33,
-    "mbps": 20.42,
+    "mbps": 18.98,
     "clamped": 0.0
    },
    {
     "t": 34,
-    "mbps": 16.78,
+    "mbps": 18.53,
     "clamped": 0.0
    },
    {
     "t": 35,
-    "mbps": 20.83,
+    "mbps": 18.72,
     "clamped": 0.0
    },
    {
     "t": 36,
-    "mbps": 12.34,
+    "mbps": 11.74,
     "clamped": 0.0
    },
    {
     "t": 37,
-    "mbps": 17.4,
+    "mbps": 18.03,
     "clamped": 0.0
    },
    {
     "t": 38,
-    "mbps": 20.57,
-    "clamped": 0.0
-   },
-   {
-    "t": 39,
-    "mbps": 19.94,
-    "clamped": 0.0
-   },
-   {
-    "t": 40,
-    "mbps": 6.08,
-    "clamped": 0.0
-   },
-   {
-    "t": 41,
-    "mbps": 20.12,
-    "clamped": 0.0
-   },
-   {
-    "t": 42,
-    "mbps": 15.8,
-    "clamped": 0.0
-   },
-   {
-    "t": 43,
-    "mbps": 17.75,
-    "clamped": 0.0
-   },
-   {
-    "t": 44,
-    "mbps": 10.52,
-    "clamped": 0.0
-   },
-   {
-    "t": 45,
-    "mbps": 11.42,
-    "clamped": 0.0
-   },
-   {
-    "t": 46,
-    "mbps": 12.02,
-    "clamped": 0.0
-   },
-   {
-    "t": 47,
-    "mbps": 11.14,
-    "clamped": 0.0
-   },
-   {
-    "t": 48,
-    "mbps": 17.77,
-    "clamped": 0.0
-   },
-   {
-    "t": 49,
-    "mbps": 12.63,
-    "clamped": 0.0
-   },
-   {
-    "t": 50,
-    "mbps": 17.46,
-    "clamped": 0.0
-   },
-   {
-    "t": 51,
-    "mbps": 16.06,
-    "clamped": 0.0
-   },
-   {
-    "t": 52,
-    "mbps": 17.61,
-    "clamped": 0.0
-   },
-   {
-    "t": 53,
     "mbps": 20.14,
     "clamped": 0.0
    },
    {
+    "t": 39,
+    "mbps": 20.01,
+    "clamped": 0.0
+   },
+   {
+    "t": 40,
+    "mbps": 6.93,
+    "clamped": 0.0
+   },
+   {
+    "t": 41,
+    "mbps": 19.21,
+    "clamped": 0.0
+   },
+   {
+    "t": 42,
+    "mbps": 15.83,
+    "clamped": 0.0
+   },
+   {
+    "t": 43,
+    "mbps": 17.77,
+    "clamped": 0.0
+   },
+   {
+    "t": 44,
+    "mbps": 10.41,
+    "clamped": 0.0
+   },
+   {
+    "t": 45,
+    "mbps": 11.37,
+    "clamped": 0.0
+   },
+   {
+    "t": 46,
+    "mbps": 12.34,
+    "clamped": 0.0
+   },
+   {
+    "t": 47,
+    "mbps": 10.99,
+    "clamped": 0.0
+   },
+   {
+    "t": 48,
+    "mbps": 17.57,
+    "clamped": 0.0
+   },
+   {
+    "t": 49,
+    "mbps": 13.13,
+    "clamped": 0.0
+   },
+   {
+    "t": 50,
+    "mbps": 17.18,
+    "clamped": 0.0
+   },
+   {
+    "t": 51,
+    "mbps": 16.01,
+    "clamped": 0.0
+   },
+   {
+    "t": 52,
+    "mbps": 18.52,
+    "clamped": 0.0
+   },
+   {
+    "t": 53,
+    "mbps": 19.03,
+    "clamped": 0.0
+   },
+   {
     "t": 54,
-    "mbps": 18.6,
+    "mbps": 19.35,
     "clamped": 0.0
    },
    {
     "t": 55,
-    "mbps": 19.15,
+    "mbps": 18.55,
     "clamped": 0.0
    },
    {
     "t": 56,
-    "mbps": 12.79,
+    "mbps": 15.3,
     "clamped": 0.0
    },
    {
     "t": 57,
-    "mbps": 20.97,
+    "mbps": 19.47,
     "clamped": 0.0
    },
    {
     "t": 58,
-    "mbps": 20.75,
+    "mbps": 19.54,
     "clamped": 0.0
    },
    {
     "t": 59,
-    "mbps": 16.28,
-    "clamped": 0.0
-   },
-   {
-    "t": 60,
-    "mbps": 5.49,
+    "mbps": 16.4,
     "clamped": 0.0
    }
   ],
   "7.0.0-43-generic fetch-write-nolimit": [
    {
     "t": 1,
-    "mbps": 17.48,
+    "mbps": 17.6,
     "clamped": 0.0
    },
    {
     "t": 2,
-    "mbps": 20.46,
+    "mbps": 20.28,
     "clamped": 0.0
    },
    {
     "t": 3,
-    "mbps": 13.95,
+    "mbps": 13.91,
     "clamped": 0.0
    },
    {
     "t": 4,
-    "mbps": 12.17,
+    "mbps": 12.98,
     "clamped": 0.0
    },
    {
     "t": 5,
-    "mbps": 20.57,
+    "mbps": 20.42,
     "clamped": 0.0
    },
    {
     "t": 6,
-    "mbps": 17.18,
+    "mbps": 17.31,
     "clamped": 0.0
    },
    {
     "t": 7,
-    "mbps": 20.54,
+    "mbps": 19.78,
     "clamped": 0.0
    },
    {
     "t": 8,
-    "mbps": 16.95,
+    "mbps": 17.8,
     "clamped": 0.0
    },
    {
     "t": 9,
-    "mbps": 20.83,
+    "mbps": 20.07,
     "clamped": 0.0
    },
    {
     "t": 10,
-    "mbps": 17.18,
+    "mbps": 17.86,
     "clamped": 0.0
    },
    {
     "t": 11,
-    "mbps": 20.54,
+    "mbps": 19.88,
     "clamped": 0.0
    },
    {
     "t": 12,
-    "mbps": 20.2,
+    "mbps": 20.22,
     "clamped": 0.0
    },
    {
     "t": 13,
-    "mbps": 17.98,
+    "mbps": 19.61,
     "clamped": 0.0
    },
    {
     "t": 14,
-    "mbps": 20.52,
+    "mbps": 18.7,
     "clamped": 0.0
    },
    {
     "t": 15,
-    "mbps": 18.37,
+    "mbps": 19.59,
     "clamped": 0.0
    },
    {
     "t": 16,
-    "mbps": 19.48,
+    "mbps": 18.85,
     "clamped": 0.0
    },
    {
     "t": 17,
-    "mbps": 16.86,
+    "mbps": 19.3,
     "clamped": 0.0
    },
    {
     "t": 18,
-    "mbps": 21.7,
+    "mbps": 20.23,
     "clamped": 0.0
    },
    {
     "t": 19,
-    "mbps": 20.1,
+    "mbps": 19.14,
     "clamped": 0.0
    },
    {
     "t": 20,
-    "mbps": 19.63,
+    "mbps": 19.54,
     "clamped": 0.0
    },
    {
     "t": 21,
-    "mbps": 18.12,
+    "mbps": 17.99,
     "clamped": 0.0
    },
    {
     "t": 22,
-    "mbps": 18.28,
+    "mbps": 19.12,
     "clamped": 0.0
    },
    {
     "t": 23,
-    "mbps": 12.24,
+    "mbps": 11.19,
     "clamped": 0.0
    },
    {
     "t": 24,
-    "mbps": 11.48,
+    "mbps": 12.0,
     "clamped": 0.0
    },
    {
     "t": 25,
-    "mbps": 13.14,
+    "mbps": 12.39,
     "clamped": 0.0
    },
    {
     "t": 26,
-    "mbps": 11.94,
+    "mbps": 12.06,
     "clamped": 0.0
    },
    {
     "t": 27,
-    "mbps": 7.66,
+    "mbps": 7.98,
     "clamped": 0.0
    },
    {
     "t": 28,
-    "mbps": 17.54,
+    "mbps": 17.34,
     "clamped": 0.0
    },
    {
     "t": 29,
-    "mbps": 4.49,
+    "mbps": 4.08,
     "clamped": 0.8
    },
    {
     "t": 30,
-    "mbps": 12.63,
+    "mbps": 14.72,
     "clamped": 0.2
    },
    {
     "t": 31,
-    "mbps": 20.6,
+    "mbps": 18.73,
     "clamped": 0.0
    },
    {
     "t": 32,
-    "mbps": 17.53,
+    "mbps": 19.16,
     "clamped": 0.0
    },
    {
     "t": 33,
-    "mbps": 20.21,
+    "mbps": 18.46,
     "clamped": 0.0
    },
    {
     "t": 34,
-    "mbps": 17.69,
+    "mbps": 19.39,
     "clamped": 0.0
    },
    {
     "t": 35,
-    "mbps": 20.13,
+    "mbps": 19.35,
     "clamped": 0.0
    },
    {
     "t": 36,
-    "mbps": 16.84,
+    "mbps": 15.81,
     "clamped": 0.2
    },
    {
     "t": 37,
-    "mbps": 4.06,
+    "mbps": 4.1,
     "clamped": 0.8
    },
    {
     "t": 38,
-    "mbps": 0.37,
+    "mbps": 0.33,
     "clamped": 1.0
    },
    {
     "t": 39,
-    "mbps": 0.32,
-    "clamped": 0.8888888888888888
+    "mbps": 3.09,
+    "clamped": 0.89
    },
    {
     "t": 40,
-    "mbps": 3.84,
+    "mbps": 1.07,
     "clamped": 1.0
    },
    {
     "t": 41,
-    "mbps": 8.07,
+    "mbps": 8.12,
     "clamped": 0.5
    },
    {
     "t": 42,
-    "mbps": 0.38,
+    "mbps": 0.32,
     "clamped": 1.0
    },
    {
@@ -1889,82 +1864,77 @@
    },
    {
     "t": 45,
-    "mbps": 2.96,
+    "mbps": 5.02,
     "clamped": 0.7
    },
    {
     "t": 46,
-    "mbps": 20.62,
+    "mbps": 20.36,
     "clamped": 0.0
    },
    {
     "t": 47,
-    "mbps": 16.86,
+    "mbps": 18.33,
     "clamped": 0.0
    },
    {
     "t": 48,
-    "mbps": 21.52,
+    "mbps": 20.16,
     "clamped": 0.0
    },
    {
     "t": 49,
-    "mbps": 20.24,
+    "mbps": 18.56,
     "clamped": 0.0
    },
    {
     "t": 50,
-    "mbps": 17.23,
+    "mbps": 18.47,
     "clamped": 0.0
    },
    {
     "t": 51,
-    "mbps": 20.54,
+    "mbps": 19.46,
     "clamped": 0.0
    },
    {
     "t": 52,
-    "mbps": 19.44,
+    "mbps": 19.88,
     "clamped": 0.0
    },
    {
     "t": 53,
-    "mbps": 18.75,
+    "mbps": 19.96,
     "clamped": 0.0
    },
    {
     "t": 54,
-    "mbps": 20.57,
+    "mbps": 19.42,
     "clamped": 0.0
    },
    {
     "t": 55,
-    "mbps": 16.78,
+    "mbps": 16.84,
     "clamped": 0.0
    },
    {
     "t": 56,
-    "mbps": 18.41,
+    "mbps": 18.84,
     "clamped": 0.0
    },
    {
     "t": 57,
-    "mbps": 19.53,
+    "mbps": 19.27,
     "clamped": 0.0
    },
    {
     "t": 58,
-    "mbps": 20.73,
+    "mbps": 19.83,
     "clamped": 0.0
    },
    {
     "t": 59,
-    "mbps": 19.9,
-    "clamped": 0.0
-   },
-   {
-    "t": 60,
-    "mbps": 2.67,
+    "mbps": 20.27,
     "clamped": 0.0
    }
   ]

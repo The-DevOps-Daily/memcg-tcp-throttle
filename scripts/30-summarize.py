@@ -7,11 +7,17 @@ Writes <batch>/summary.json and <batch>/summary.md next to each batch.
 Refuses a batch with a run that has no meta.json, a non-zero exit code, or a
 code stamp that differs from the rest of the batch.
 
-Phases (seconds after the driver starts the peer; churn starts at 15): base 5-15, churn 20-45, after 50-60.
-Throughput is from the lab end's TCP_INFO: bytes_received for a receiving
-flow, bytes_acked for a sending one. "clamped" is the share of 100 ms samples
-with rcv_ssthresh <= 4 * advmss. Reclaim efficiency is pgsteal / pgscan in the
-cgroup that holds the churn, over the churn phase.
+Phases (seconds after the driver starts the peer; churn starts at 15): base 5-15,
+churn 20-45, after 50-60. Throughput: for many-connection runs, the lab end's
+own running byte count (bytes received, or bytes accepted by send() when it
+sends); for one long connection, TCP_INFO bytes_received or bytes_acked. Both
+are divided by the actual time between the first and last sample in the phase.
+Connection times count only connections that start and end inside the phase.
+"clamped" is the share of 100 ms samples in the phase with rcv_ssthresh <=
+4 * advmss. Reclaim efficiency is pgsteal / pgscan in the cgroup that holds the
+workload, from 15 to 46 s. Event counters (sock_throttled, high, max) and
+vmpressure windows cover the whole run. Per-config values are medians of the
+per-run values.
 """
 import glob
 import gzip
@@ -84,7 +90,7 @@ def run_summary(rdir):
         out[f"{ph}_rcv_ssthresh_med"] = statistics.median(x["rcv_ssthresh"] for x in xs)
         out[f"{ph}_sndbuf_med"] = statistics.median(x["sndbuf"] for x in xs)
         out[f"{ph}_snd_cwnd_med"] = statistics.median(x["snd_cwnd"] for x in xs)
-        cs = [c for c in conns if a <= c["t"] < b]
+        cs = [c for c in conns if a <= c["t"] and c["end"] - meta["t0_epoch"] < b]
         out[f"{ph}_conns"] = len(cs)
         out[f"{ph}_conn_secs_med"] = round(statistics.median(c["secs"] for c in cs), 3) if cs else None
         out[f"{ph}_conn_secs_max"] = round(max(c["secs"] for c in cs), 3) if cs else None
@@ -142,6 +148,7 @@ def run_summary(rdir):
             churn_bytes += sum(r["total_bytes"] for r in rs if r.get("kind") == "end")
     out["churn_gb"] = round(churn_bytes / 1e9, 2)
     vp = find(rdir, "vmpressure.txt")
+    out["vmp_ok"] = bool(vp) and "Attach" in open(vp).read(200)
     if vp:
         secs = parse_vmpressure(vp, meta["t0_epoch"])
         names = {os.path.basename(meta["flow_cg"]), os.path.basename(meta["churn_cg"])}
@@ -153,12 +160,21 @@ def run_summary(rdir):
             out[f"vmp_{nm}_windows"] = win
             out[f"vmp_{nm}_pressure_windows"] = pw
         fl = os.path.basename(meta["flow_cg"])
-        # seconds with at least one pressure window in the flow's own cgroup
-        out["vmp_flow_pressure_secs"] = sum(1 for t, d in secs if d.get("pressure_win", {}).get(fl, 0))
+        # one-second report buckets with at least one pressure window in the
+        # flow's own cgroup (not the time the flag was set)
+        out["vmp_flow_pressure_buckets"] = sum(1 for t, d in secs if d.get("pressure_win", {}).get(fl, 0))
+    # a socket error on the lab end during the measured 60 s makes the run invalid
+    errs = [r for r in jl(find(rdir, "flow.jsonl"))
+            if r.get("kind") == "error" and r["epoch"] - meta["t0_epoch"] < meta["seconds"]]
+    out["flow_errors"] = len(errs)
     out["flow_cg"] = meta.get("flow_cg")
     out["churn_cg"] = meta.get("churn_cg")
     out["exit"] = meta["exit"]
     return out
+
+
+def meta_traced(d):
+    return json.load(open(f"{d}/meta.json")).get("traced", False)
 
 
 def med(vals):
@@ -182,6 +198,10 @@ def summarize(batch):
         bad = [k for k, v in ex.items() if (v not in (0, None) and not isinstance(v, list)) or (isinstance(v, list) and any(x != 0 for x in v))]
         if bad:
             raise SystemExit(f"refusing {batch}: {r['run']} exited non-zero: {ex}")
+        if r["flow_errors"]:
+            raise SystemExit(f"refusing {batch}: {r['run']} had {r['flow_errors']} socket errors in the measured phase")
+        if meta_traced(d) and not r.get("vmp_ok"):
+            raise SystemExit(f"refusing {batch}: {r['run']} has an empty vmpressure trace")
         rows.append(r)
     codes = {r["code"] for r in rows}
     if len(codes) != 1:
@@ -205,6 +225,7 @@ def summarize(batch):
             "after_mbps": med(r["after_mbps"] for r in rs),
             "churn_clamped_pct": med(r.get("churn_clamped_pct") for r in rs),
             "churn_clamped_range": rng([r.get("churn_clamped_pct") for r in rs]),
+            "churn_conns_complete": med(r.get("churn_conns") for r in rs),
             "reclaim_eff_pct": med(r["reclaim_eff_pct"] for r in rs),
             "sock_throttled": med(r["sock_throttled"] for r in rs),
             "sock_throttled_range": rng([r["sock_throttled"] for r in rs]),

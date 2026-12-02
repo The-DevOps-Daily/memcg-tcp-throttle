@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Anywhere with curl: print the upstream kernel lines this repo relies on, at pinned tags.
+# Anywhere with curl: print the upstream kernel lines this repo relies on, at pinned tags
+# (v7.4-rc5 was the newest tag on 2026-12-02).
 # Writes results/01-source-check.txt.
 set -euo pipefail
 OUT=results/01-source-check.txt
@@ -13,9 +14,11 @@ show() { # tag file pattern [after]
   echo
 }
 {
-for tag in v6.8 v6.19 v7.0 v7.3; do
+for tag in v6.8 v6.19 v7.0 v7.3 v7.4-rc5; do
   echo "================ $tag"
   show $tag mm/vmpressure.c 'vmpressure_win =|vmpressure_level_med =|mem_cgroup_is_root\(memcg\)|level > VMPRESSURE_LOW|socket_pressure' 1
+  show $tag mm/vmpressure.c 'static enum vmpressure_levels vmpressure_calc_level' 22
+  show $tag mm/vmpressure.c 'spin_lock\(&vmpr->sr_lock\);' 8
   show $tag include/net/tcp.h 'static inline void tcp_adjust_rcv_ssthresh' 3
   show $tag include/net/tcp.h 'static inline bool tcp_under_memory_pressure' 10
   show $tag net/ipv4/tcp_input.c 'room = min_t\(int, tp->window_clamp' 6

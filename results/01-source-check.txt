@@ -15,6 +15,62 @@
 319:			WRITE_ONCE(memcg->socket_pressure, jiffies + HZ);
 320-		}
 
+### v6.8 mm/vmpressure.c /static enum vmpressure_levels vmpressure_calc_level/
+120:static enum vmpressure_levels vmpressure_calc_level(unsigned long scanned,
+121-						    unsigned long reclaimed)
+122-{
+123-	unsigned long scale = scanned + reclaimed;
+124-	unsigned long pressure = 0;
+125-
+126-	/*
+127-	 * reclaimed can be greater than scanned for things such as reclaimed
+128-	 * slab pages. shrink_node() just adds reclaimed pages without a
+129-	 * related increment to scanned pages.
+130-	 */
+131-	if (reclaimed >= scanned)
+132-		goto out;
+133-	/*
+134-	 * We calculate the ratio (in percents) of how many pages were
+135-	 * scanned vs. reclaimed in a given time frame (window). Note that
+136-	 * time is in VM reclaimer's "ticks", i.e. number of pages
+137-	 * scanned. This makes it possible to set desired reaction time
+138-	 * and serves as a ratelimit.
+139-	 */
+140-	pressure = scale - (reclaimed * scale / scanned);
+141-	pressure = pressure * 100 / scale;
+142-
+
+### v6.8 mm/vmpressure.c /spin_lock\(&vmpr->sr_lock\);/
+189:	spin_lock(&vmpr->sr_lock);
+190-	/*
+191-	 * Several contexts might be calling vmpressure(), so it is
+192-	 * possible that the work was rescheduled again before the old
+193-	 * work context cleared the counters. In that case we will run
+194-	 * just after the old work returns, but then scanned might be zero
+195-	 * here. No need for any locks here since we don't care if
+196-	 * vmpr->reclaimed is in sync.
+197-	 */
+--
+283:		spin_lock(&vmpr->sr_lock);
+284-		scanned = vmpr->tree_scanned += scanned;
+285-		vmpr->tree_reclaimed += reclaimed;
+286-		spin_unlock(&vmpr->sr_lock);
+287-
+288-		if (scanned < vmpressure_win)
+289-			return;
+290-		schedule_work(&vmpr->work);
+291-	} else {
+--
+298:		spin_lock(&vmpr->sr_lock);
+299-		scanned = vmpr->scanned += scanned;
+300-		reclaimed = vmpr->reclaimed += reclaimed;
+301-		if (scanned < vmpressure_win) {
+302-			spin_unlock(&vmpr->sr_lock);
+303-			return;
+304-		}
+305-		vmpr->scanned = vmpr->reclaimed = 0;
+306-		spin_unlock(&vmpr->sr_lock);
+
 ### v6.8 include/net/tcp.h /static inline void tcp_adjust_rcv_ssthresh/
 1532:static inline void tcp_adjust_rcv_ssthresh(struct sock *sk)
 1533-{
@@ -122,6 +178,62 @@
 319:			mem_cgroup_set_socket_pressure(memcg);
 320-		}
 
+### v6.19 mm/vmpressure.c /static enum vmpressure_levels vmpressure_calc_level/
+120:static enum vmpressure_levels vmpressure_calc_level(unsigned long scanned,
+121-						    unsigned long reclaimed)
+122-{
+123-	unsigned long scale = scanned + reclaimed;
+124-	unsigned long pressure = 0;
+125-
+126-	/*
+127-	 * reclaimed can be greater than scanned for things such as reclaimed
+128-	 * slab pages. shrink_node() just adds reclaimed pages without a
+129-	 * related increment to scanned pages.
+130-	 */
+131-	if (reclaimed >= scanned)
+132-		goto out;
+133-	/*
+134-	 * We calculate the ratio (in percents) of how many pages were
+135-	 * scanned vs. reclaimed in a given time frame (window). Note that
+136-	 * time is in VM reclaimer's "ticks", i.e. number of pages
+137-	 * scanned. This makes it possible to set desired reaction time
+138-	 * and serves as a ratelimit.
+139-	 */
+140-	pressure = scale - (reclaimed * scale / scanned);
+141-	pressure = pressure * 100 / scale;
+142-
+
+### v6.19 mm/vmpressure.c /spin_lock\(&vmpr->sr_lock\);/
+189:	spin_lock(&vmpr->sr_lock);
+190-	/*
+191-	 * Several contexts might be calling vmpressure(), so it is
+192-	 * possible that the work was rescheduled again before the old
+193-	 * work context cleared the counters. In that case we will run
+194-	 * just after the old work returns, but then scanned might be zero
+195-	 * here. No need for any locks here since we don't care if
+196-	 * vmpr->reclaimed is in sync.
+197-	 */
+--
+283:		spin_lock(&vmpr->sr_lock);
+284-		scanned = vmpr->tree_scanned += scanned;
+285-		vmpr->tree_reclaimed += reclaimed;
+286-		spin_unlock(&vmpr->sr_lock);
+287-
+288-		if (scanned < vmpressure_win)
+289-			return;
+290-		schedule_work(&vmpr->work);
+291-	} else {
+--
+298:		spin_lock(&vmpr->sr_lock);
+299-		scanned = vmpr->scanned += scanned;
+300-		reclaimed = vmpr->reclaimed += reclaimed;
+301-		if (scanned < vmpressure_win) {
+302-			spin_unlock(&vmpr->sr_lock);
+303-			return;
+304-		}
+305-		vmpr->scanned = vmpr->reclaimed = 0;
+306-		spin_unlock(&vmpr->sr_lock);
+
 ### v6.19 include/net/tcp.h /static inline void tcp_adjust_rcv_ssthresh/
 1678:static inline void tcp_adjust_rcv_ssthresh(struct sock *sk)
 1679-{
@@ -207,6 +319,62 @@
 --
 319:			mem_cgroup_set_socket_pressure(memcg);
 320-		}
+
+### v7.0 mm/vmpressure.c /static enum vmpressure_levels vmpressure_calc_level/
+120:static enum vmpressure_levels vmpressure_calc_level(unsigned long scanned,
+121-						    unsigned long reclaimed)
+122-{
+123-	unsigned long scale = scanned + reclaimed;
+124-	unsigned long pressure = 0;
+125-
+126-	/*
+127-	 * reclaimed can be greater than scanned for things such as reclaimed
+128-	 * slab pages. shrink_node() just adds reclaimed pages without a
+129-	 * related increment to scanned pages.
+130-	 */
+131-	if (reclaimed >= scanned)
+132-		goto out;
+133-	/*
+134-	 * We calculate the ratio (in percents) of how many pages were
+135-	 * scanned vs. reclaimed in a given time frame (window). Note that
+136-	 * time is in VM reclaimer's "ticks", i.e. number of pages
+137-	 * scanned. This makes it possible to set desired reaction time
+138-	 * and serves as a ratelimit.
+139-	 */
+140-	pressure = scale - (reclaimed * scale / scanned);
+141-	pressure = pressure * 100 / scale;
+142-
+
+### v7.0 mm/vmpressure.c /spin_lock\(&vmpr->sr_lock\);/
+189:	spin_lock(&vmpr->sr_lock);
+190-	/*
+191-	 * Several contexts might be calling vmpressure(), so it is
+192-	 * possible that the work was rescheduled again before the old
+193-	 * work context cleared the counters. In that case we will run
+194-	 * just after the old work returns, but then scanned might be zero
+195-	 * here. No need for any locks here since we don't care if
+196-	 * vmpr->reclaimed is in sync.
+197-	 */
+--
+283:		spin_lock(&vmpr->sr_lock);
+284-		scanned = vmpr->tree_scanned += scanned;
+285-		vmpr->tree_reclaimed += reclaimed;
+286-		spin_unlock(&vmpr->sr_lock);
+287-
+288-		if (scanned < vmpressure_win)
+289-			return;
+290-		schedule_work(&vmpr->work);
+291-	} else {
+--
+298:		spin_lock(&vmpr->sr_lock);
+299-		scanned = vmpr->scanned += scanned;
+300-		reclaimed = vmpr->reclaimed += reclaimed;
+301-		if (scanned < vmpressure_win) {
+302-			spin_unlock(&vmpr->sr_lock);
+303-			return;
+304-		}
+305-		vmpr->scanned = vmpr->reclaimed = 0;
+306-		spin_unlock(&vmpr->sr_lock);
 
 ### v7.0 include/net/tcp.h /static inline void tcp_adjust_rcv_ssthresh/
 1739:static inline void tcp_adjust_rcv_ssthresh(struct sock *sk)
@@ -294,6 +462,20 @@
 191:			mem_cgroup_set_socket_pressure(memcg);
 192-		}
 
+### v7.3 mm/vmpressure.c /static enum vmpressure_levels vmpressure_calc_level/
+(no match)
+
+### v7.3 mm/vmpressure.c /spin_lock\(&vmpr->sr_lock\);/
+162:		spin_lock(&vmpr->sr_lock);
+163-		scanned = vmpr->scanned += scanned;
+164-		reclaimed = vmpr->reclaimed += reclaimed;
+165-		if (scanned < vmpressure_win) {
+166-			spin_unlock(&vmpr->sr_lock);
+167-			return;
+168-		}
+169-		vmpr->scanned = vmpr->reclaimed = 0;
+170-		spin_unlock(&vmpr->sr_lock);
+
 ### v7.3 include/net/tcp.h /static inline void tcp_adjust_rcv_ssthresh/
 1800:static inline void tcp_adjust_rcv_ssthresh(struct sock *sk)
 1801-{
@@ -362,4 +544,104 @@
 1540:          sock_throttled
 1541-                The number of times network sockets associated with
 1542-                this cgroup are throttled.
+
+================ v7.4-rc5
+### v7.4-rc5 mm/vmpressure.c /vmpressure_win =|vmpressure_level_med =|mem_cgroup_is_root\(memcg\)|level > VMPRESSURE_LOW|socket_pressure/
+34:const unsigned long vmpressure_win = SWAP_CLUSTER_MAX * 16;
+35-
+--
+42:static const unsigned int vmpressure_level_med = 60;
+43-static const unsigned int vmpressure_level_critical = 95;
+--
+156:		if (!memcg || mem_cgroup_is_root(memcg))
+157-			return;
+--
+179:		if (level > VMPRESSURE_LOW && order <= PAGE_ALLOC_COSTLY_ORDER) {
+180-			/*
+--
+188:			mem_cgroup_set_socket_pressure(memcg);
+189-		}
+
+### v7.4-rc5 mm/vmpressure.c /static enum vmpressure_levels vmpressure_calc_level/
+(no match)
+
+### v7.4-rc5 mm/vmpressure.c /spin_lock\(&vmpr->sr_lock\);/
+159:		spin_lock(&vmpr->sr_lock);
+160-		scanned = vmpr->scanned += scanned;
+161-		reclaimed = vmpr->reclaimed += reclaimed;
+162-		if (scanned < vmpressure_win) {
+163-			spin_unlock(&vmpr->sr_lock);
+164-			return;
+165-		}
+166-		vmpr->scanned = vmpr->reclaimed = 0;
+167-		spin_unlock(&vmpr->sr_lock);
+
+### v7.4-rc5 include/net/tcp.h /static inline void tcp_adjust_rcv_ssthresh/
+1865:static inline void tcp_adjust_rcv_ssthresh(struct sock *sk)
+1866-{
+1867-	__tcp_adjust_rcv_ssthresh(sk, 4U * tcp_sk(sk)->advmss);
+1868-}
+
+### v7.4-rc5 include/net/tcp.h /static inline bool tcp_under_memory_pressure/
+306:static inline bool tcp_under_memory_pressure(const struct sock *sk)
+307-{
+308-	if (mem_cgroup_sk_enabled(sk) &&
+309-	    mem_cgroup_sk_under_memory_pressure(sk))
+310-		return true;
+311-
+312-	if (sk->sk_bypass_prot_mem)
+313-		return false;
+314-
+315-	return READ_ONCE(tcp_memory_pressure);
+316-}
+
+### v7.4-rc5 net/ipv4/tcp_input.c /room = min_t\(int, tp->window_clamp/
+734:	room = min_t(int, tp->window_clamp, tcp_space(sk)) - tp->rcv_ssthresh;
+735-
+736-	if (room <= 0)
+737-		return;
+738-
+739-	/* Check #1 */
+740-	if (!tcp_under_memory_pressure(sk)) {
+
+### v7.4-rc5 net/ipv4/tcp_input.c /Under pressure:/
+758:		/* Under pressure:
+759-		 * Adjust rcv_ssthresh according to reserved mem
+760-		 */
+761-		tcp_adjust_rcv_ssthresh(sk);
+762-	}
+
+### v7.4-rc5 net/ipv4/tcp_input.c /static bool tcp_should_expand_sndbuf/
+6134:static bool tcp_should_expand_sndbuf(struct sock *sk)
+6135-{
+6136-	const struct tcp_sock *tp = tcp_sk(sk);
+6137-
+6138-	/* If the user specified a specific send buffer setting, do
+6139-	 * not modify it.
+6140-	 */
+6141-	if (sk->sk_userlocks & SOCK_SNDBUF_LOCK)
+6142-		return false;
+6143-
+6144-	/* If we are under global TCP memory pressure, do not expand.  */
+6145-	if (tcp_under_memory_pressure(sk)) {
+6146-		int unused_mem = sk_unused_reserved_mem(sk);
+6147-
+6148-		/* Adjust sndbuf according to reserved mem. But make sure
+
+### v7.4-rc5 include/linux/memcontrol.h /MEMCG_SOCK_THROTTLED|socket_pressure = jiffies \+ HZ|jiffies_64\(\) \+ HZ/
+57:	MEMCG_SOCK_THROTTLED,
+--
+1688:	u64 val = get_jiffies_64() + HZ;
+
+### v7.4-rc5 include/linux/memcontrol.h /static inline bool mem_cgroup_under_socket_pressure/
+(no match)
+
+### v7.4-rc5 include/net/sock.h /MEMCG_SOCK_THROTTLED/
+2733:					   MEMCG_SOCK_THROTTLED);
+2734-			return true;
+
+### v7.4-rc5 Documentation/admin-guide/cgroup-v2.rst /sock_throttled/
+1544:          sock_throttled
+1545-                The number of times network sockets associated with
+1546-                this cgroup are throttled.
 

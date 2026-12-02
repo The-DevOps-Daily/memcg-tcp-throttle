@@ -4,7 +4,7 @@ kernel 7.0.0-43-generic, code d03a9d6763db1ca9, medians over reps (range where s
 
 | config | n | base_mbps | churn_mbps | churn_mbps_range | after_mbps | base_conn_secs_med | churn_conn_secs_med | churn_conn_secs_max | churn_clamped_pct | reclaim_eff_pct | vmp_flow_pressure_windows | vmp_churn_pressure_windows | sock_throttled | TCPMemoryPressures | base_sndbuf_med | churn_sndbuf_med | churn_gb | churn_cpu_busy_pct | oom_kill |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| k8s-same | 3 | 13.85 | 0.28 | 0.28 to 0.29 | 15.86 | 0.22 | 11.53 | 14.821 | 100.0 | 56.3 | 6900 | 6900 | 2137 | 0 | 87040.0 | 87040 | 0.0 | 74.4 | 0 |
+| k8s-same | 3 | 13.85 | 0.28 | 0.28 to 0.29 | 15.86 | 0.22 | 14.66 | 14.821 | 100.0 | 56.3 | 6900 | 6900 | 2137 | 0 | 87040.0 | 87040 | 0.0 | 74.4 | 0 |
 | k8s-split | 3 | 16.28 | 15.21 | 12.33 to 15.71 | 15.78 | 0.22 | 0.22 | 0.901 | 0.0 | 67.3 | 0 | 4732 | 0 | 0 | 87040 | 87040 | 0.0 | 70.3 | 0 |
 
 ## Runs

@@ -11,6 +11,11 @@
  * Linux 4.5 to 7.1. Linux 7.2 adds an order argument after gfp and skips
  * socket pressure for order > 3, so this script needs changes there.
  * Prints once a second: windows, pressure windows and the pages in them, per cgroup.
+ *
+ * This is a reconstruction, so treat the counts as estimates: the kernel adds
+ * up a window under vmpr->sr_lock and this script does not, the windows start
+ * empty when the script attaches (the kernel may already be part-way through
+ * one), and cgroups with the same directory name are added up in the output.
  */
 kprobe:vmpressure
 / arg2 == 0 && (arg0 & 0xca) && arg3 > 0 /

@@ -23,20 +23,30 @@ def jl(path):
 
 
 def timeline(rdir):
+    """MB/s per whole second, from the running byte count interpolated onto
+    second boundaries (samples are ~100 ms apart; partial seconds are left out)."""
     meta = json.load(open(f"{rdir}/meta.json"))
     rows = [r for r in jl(f"{rdir}/flow.jsonl") if r.get("kind") == "s"]
-    per = {}
-    for r in rows:
-        sec = int(r["epoch"] - meta["t0_epoch"])
-        per.setdefault(sec, []).append(r)
+    pts = [(r["epoch"] - meta["t0_epoch"], r["app_bytes"]) for r in rows]
+
+    def at(t):
+        for (t1, b1), (t2, b2) in zip(pts, pts[1:]):
+            if t1 <= t <= t2:
+                return b1 + (b2 - b1) * (t - t1) / (t2 - t1) if t2 > t1 else b1
+        return None
+
     out = []
-    prev = None
-    for sec in sorted(per):
-        last = per[sec][-1]
-        if prev is not None:
-            out.append({"t": sec, "mbps": round((last["app_bytes"] - prev) / 1e6, 2),
-                        "clamped": sum(1 for r in per[sec] if r["rcv_ssthresh"] <= 4 * r["advmss"]) / len(per[sec])})
-        prev = last["app_bytes"]
+    for sec in range(int(pts[0][0]) + 1, int(pts[-1][0])):
+        a, b = at(sec), at(sec + 1)
+        if a is None or b is None:
+            continue
+        out.append({"t": sec, "mbps": round((b - a) / 1e6, 2)})
+    clamp = {}
+    for r in rows:
+        clamp.setdefault(int(r["epoch"] - meta["t0_epoch"]), []).append(r["rcv_ssthresh"] <= 4 * r["advmss"])
+    for o in out:
+        c = clamp.get(o["t"], [])
+        o["clamped"] = round(sum(c) / len(c), 2) if c else None
     return out
 
 
