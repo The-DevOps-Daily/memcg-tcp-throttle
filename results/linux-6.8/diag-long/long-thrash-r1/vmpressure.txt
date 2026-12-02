@@ -1,0 +1,425 @@
+Attaching 3 probes...
+T 1796204832
+
+
+
+
+T 1796204833
+
+
+
+
+T 1796204834
+
+
+
+
+T 1796204835
+
+
+
+
+T 1796204836
+
+
+
+
+T 1796204837
+
+
+
+
+T 1796204838
+
+
+
+
+T 1796204839
+
+
+
+
+T 1796204840
+
+
+
+
+T 1796204841
+
+
+
+
+T 1796204842
+
+
+
+
+T 1796204843
+
+
+
+
+T 1796204844
+
+
+
+
+T 1796204845
+
+
+
+
+T 1796204846
+
+
+
+
+T 1796204847
+
+
+
+
+T 1796204848
+
+
+
+
+T 1796204849
+
+
+
+
+T 1796204850
+
+
+
+
+T 1796204851
+
+
+
+
+T 1796204852
+
+
+
+
+T 1796204853
+
+
+
+
+T 1796204854
+
+
+
+
+T 1796204855
+
+
+
+
+T 1796204856
+
+
+
+
+T 1796204857
+
+
+
+
+T 1796204858
+
+
+
+
+T 1796204859
+
+
+
+
+T 1796204860
+
+
+
+
+T 1796204861
+
+
+
+
+T 1796204862
+
+
+
+
+T 1796204863
+
+
+
+
+T 1796204864
+
+
+
+
+T 1796204865
+
+
+
+
+T 1796204866
+
+
+
+
+T 1796204867
+
+
+
+
+T 1796204868
+@win[app]: 95
+@pressure_win[app]: 33
+@win_scanned[app]: 110031
+@win_reclaimed[app]: 54012
+T 1796204869
+@win[app]: 130
+@pressure_win[app]: 42
+@win_scanned[app]: 118291
+@win_reclaimed[app]: 52557
+T 1796204870
+@win[app]: 120
+@pressure_win[app]: 25
+@win_scanned[app]: 93697
+@win_reclaimed[app]: 49943
+T 1796204871
+@win[app]: 109
+@pressure_win[app]: 32
+@win_scanned[app]: 86840
+@win_reclaimed[app]: 43305
+T 1796204872
+@win[app]: 101
+@pressure_win[app]: 24
+@win_scanned[app]: 84432
+@win_reclaimed[app]: 41431
+T 1796204873
+@win[app]: 116
+@pressure_win[app]: 29
+@win_scanned[app]: 99569
+@win_reclaimed[app]: 55175
+T 1796204874
+@win[app]: 129
+@pressure_win[app]: 29
+@win_scanned[app]: 123194
+@win_reclaimed[app]: 56897
+T 1796204875
+@win[app]: 134
+@pressure_win[app]: 25
+@win_scanned[app]: 104313
+@win_reclaimed[app]: 59911
+T 1796204876
+@win[app]: 142
+@pressure_win[app]: 50
+@win_scanned[app]: 116713
+@win_reclaimed[app]: 53591
+T 1796204877
+@win[app]: 147
+@pressure_win[app]: 34
+@win_scanned[app]: 102879
+@win_reclaimed[app]: 57851
+T 1796204878
+@win[app]: 148
+@pressure_win[app]: 45
+@win_scanned[app]: 122054
+@win_reclaimed[app]: 57152
+T 1796204879
+@win[app]: 144
+@pressure_win[app]: 37
+@win_scanned[app]: 111351
+@win_reclaimed[app]: 57948
+T 1796204880
+@win[app]: 138
+@pressure_win[app]: 46
+@win_scanned[app]: 106946
+@win_reclaimed[app]: 49685
+T 1796204881
+@win[app]: 119
+@pressure_win[app]: 33
+@win_scanned[app]: 90269
+@win_reclaimed[app]: 45663
+T 1796204882
+@win[app]: 115
+@pressure_win[app]: 37
+@win_scanned[app]: 85585
+@win_reclaimed[app]: 41876
+T 1796204883
+@win[app]: 137
+@pressure_win[app]: 41
+@win_scanned[app]: 95132
+@win_reclaimed[app]: 51789
+T 1796204884
+@win[app]: 130
+@pressure_win[app]: 41
+@win_scanned[app]: 92156
+@win_reclaimed[app]: 48615
+T 1796204885
+@win[app]: 116
+@pressure_win[app]: 39
+@win_scanned[app]: 94207
+@win_reclaimed[app]: 49848
+T 1796204886
+@win[app]: 118
+@pressure_win[app]: 30
+@win_scanned[app]: 100597
+@win_reclaimed[app]: 50816
+T 1796204887
+@win[app]: 142
+@pressure_win[app]: 41
+@win_scanned[app]: 118168
+@win_reclaimed[app]: 58365
+T 1796204888
+@win[app]: 133
+@pressure_win[app]: 38
+@win_scanned[app]: 120210
+@win_reclaimed[app]: 56925
+T 1796204889
+@win[app]: 133
+@pressure_win[app]: 36
+@win_scanned[app]: 96280
+@win_reclaimed[app]: 52448
+T 1796204890
+@win[app]: 128
+@pressure_win[app]: 35
+@win_scanned[app]: 109881
+@win_reclaimed[app]: 52749
+T 1796204891
+@win[app]: 94
+@pressure_win[app]: 22
+@win_scanned[app]: 69787
+@win_reclaimed[app]: 41978
+T 1796204892
+@win[app]: 138
+@pressure_win[app]: 43
+@win_scanned[app]: 117664
+@win_reclaimed[app]: 53502
+T 1796204893
+@win[app]: 132
+@pressure_win[app]: 31
+@win_scanned[app]: 97818
+@win_reclaimed[app]: 53191
+T 1796204894
+@win[app]: 159
+@pressure_win[app]: 57
+@win_scanned[app]: 119977
+@win_reclaimed[app]: 56252
+T 1796204895
+@win[app]: 150
+@pressure_win[app]: 41
+@win_scanned[app]: 101776
+@win_reclaimed[app]: 57272
+T 1796204896
+@win[app]: 144
+@pressure_win[app]: 48
+@win_scanned[app]: 105642
+@win_reclaimed[app]: 51789
+T 1796204897
+@win[app]: 103
+@pressure_win[app]: 31
+@win_scanned[app]: 72664
+@win_reclaimed[app]: 38983
+T 1796204898
+
+
+
+
+T 1796204899
+
+
+
+
+T 1796204900
+
+
+
+
+T 1796204901
+
+
+
+
+T 1796204902
+
+
+
+
+T 1796204903
+
+
+
+
+T 1796204904
+
+
+
+
+T 1796204905
+
+
+
+
+T 1796204906
+
+
+
+
+T 1796204907
+
+
+
+
+T 1796204908
+
+
+
+
+T 1796204909
+
+
+
+
+T 1796204910
+
+
+
+
+T 1796204911
+
+
+
+
+T 1796204912
+
+
+
+
+T 1796204913
+
+
+
+
+T 1796204914
+
+
+
+
+
+
+
+
+
+
+
+
+

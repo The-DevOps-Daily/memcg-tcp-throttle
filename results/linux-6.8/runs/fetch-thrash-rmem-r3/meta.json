@@ -1,0 +1,37 @@
+{
+ "run": "fetch-thrash-rmem-r3",
+ "config": "fetch-thrash-rmem",
+ "rep": 3,
+ "spec": {
+  "dir": "recv",
+  "pattern": "fetch",
+  "where": "same",
+  "churn": "anon400+mmaphot",
+  "limit": [
+   "memory.high",
+   536870912
+  ],
+  "hot_files": 1,
+  "rmem": "1048576 4194304 16777216"
+ },
+ "code": "d03a9d6763db1ca9",
+ "kernel": "6.8.0-149-generic",
+ "t0_epoch": 1796203558.6500657,
+ "churn_started_t": 15.020108461380005,
+ "churn_start": 15,
+ "churn_seconds": 30,
+ "seconds": 60,
+ "flow_cg": "/sys/fs/cgroup/cgtcp/run/app",
+ "churn_cg": "/sys/fs/cgroup/cgtcp/run/app",
+ "tcp_rmem": "1048576\t4194304\t16777216",
+ "lru_gen": "0x0007",
+ "traced": true,
+ "exit": {
+  "flow": 0,
+  "peer": 0,
+  "churn": [
+   0,
+   0
+  ]
+ }
+}

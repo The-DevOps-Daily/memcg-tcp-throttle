@@ -1,0 +1,33 @@
+#!/usr/bin/env bpftrace
+/*
+ * Diagnostic: the state tcp_grow_window() looks at, for TCP sockets on port $1
+ * (local or remote), printed for every 2000th received segment.
+ *   room = min(window_clamp, tcp_space) - rcv_ssthresh; the pressure check in
+ *   tcp_grow_window() only runs when room > 0.
+ *   pressure = 1 when the socket's own memcg has socket_pressure in the future.
+ *   bpftrace sockstate.bt 5201
+ */
+kprobe:tcp_rcv_established
+{
+	$sk = (struct sock *)arg0;
+	$lport = $sk->__sk_common.skc_num;
+	$rport = bswap($sk->__sk_common.skc_dport);
+	if ($lport != $1 && $rport != $1) {
+		return;
+	}
+	@n = count();
+	@i++;
+	if (@i % 2000 != 0) {
+		return;
+	}
+	$tp = (struct tcp_sock *)arg0;
+	$memcg = $sk->sk_memcg;
+	$p = 0;
+	if ($memcg != 0 && (uint64)$memcg->socket_pressure > *(uint64 *)kaddr("jiffies")) {
+		$p = 1;
+	}
+	time("%H:%M:%S ");
+	printf("memcg=%llx pressure=%d rcv_ssthresh=%u window_clamp=%u rcvbuf=%d rmem_alloc=%d advmss=%u\n",
+	       (uint64)$memcg, $p, $tp->rcv_ssthresh, $tp->window_clamp, $sk->sk_rcvbuf,
+	       $sk->sk_backlog.rmem_alloc.counter, $tp->advmss);
+}

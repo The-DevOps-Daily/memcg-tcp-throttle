@@ -1,0 +1,12 @@
+{
+ "flow": {
+  "events": {},
+  "events_local": {},
+  "stat": {}
+ },
+ "churn": {
+  "events": {},
+  "events_local": {},
+  "stat": {}
+ }
+}

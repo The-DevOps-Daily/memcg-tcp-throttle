@@ -1,0 +1,1 @@
+First demo attempt: the fixed 27 s wait ran the commands before the thrash started (bpftrace took longer to attach on 6.8). Kept as evidence; replaced by 25-demo.txt from a demo that waits for the first memory.high event.

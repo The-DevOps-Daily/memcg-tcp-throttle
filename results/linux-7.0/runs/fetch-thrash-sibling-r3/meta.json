@@ -1,0 +1,36 @@
+{
+ "run": "fetch-thrash-sibling-r3",
+ "config": "fetch-thrash-sibling",
+ "rep": 3,
+ "spec": {
+  "dir": "recv",
+  "pattern": "fetch",
+  "where": "sink",
+  "churn": "anon400+mmaphot",
+  "limit": [
+   "memory.high",
+   536870912
+  ],
+  "hot_files": 1
+ },
+ "code": "d03a9d6763db1ca9",
+ "kernel": "7.0.0-43-generic",
+ "t0_epoch": 1796202408.1316988,
+ "churn_started_t": 15.028507471084595,
+ "churn_start": 15,
+ "churn_seconds": 30,
+ "seconds": 60,
+ "flow_cg": "/sys/fs/cgroup/cgtcp/run/sink",
+ "churn_cg": "/sys/fs/cgroup/cgtcp/run/churn",
+ "tcp_rmem": "4096\t131072\t30582720",
+ "lru_gen": "0x0007",
+ "traced": true,
+ "exit": {
+  "flow": 0,
+  "peer": 0,
+  "churn": [
+   0,
+   0
+  ]
+ }
+}

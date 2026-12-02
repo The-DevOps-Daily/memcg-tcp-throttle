@@ -1,0 +1,38 @@
+#!/usr/bin/env bpftrace
+/*
+ * Which cgroups have TCP sockets under memcg socket pressure right now?
+ * Works on kernels before 6.19, which have no sock_throttled counter.
+ * Needs BTF (/sys/kernel/btf/vmlinux) and root.
+ *
+ * Every second, per cgroup (the socket's own memory cgroup):
+ *   pkts      segments received on established TCP sockets
+ *   pressured segments that arrived while memcg->socket_pressure was in the future
+ *   clamped   segments that arrived with rcv_ssthresh <= 4 * advmss
+ * Only the socket's own cgroup is checked. The kernel also checks its
+ * ancestors, so pressure set on a parent cgroup shows as clamped, not pressured.
+ */
+kprobe:tcp_rcv_established
+{
+	$sk = (struct sock *)arg0;
+	$tp = (struct tcp_sock *)arg0;
+	$memcg = $sk->sk_memcg;
+	if ($memcg == 0) {
+		return;
+	}
+	/* str() is repeated in each update: bpftrace 0.20 left a string kept in
+	 * a variable empty inside the if blocks */
+	@pkts[str($memcg->css.cgroup->kn->name)] = count();
+	if ((uint64)$memcg->socket_pressure > *(uint64 *)kaddr("jiffies")) {
+		@pressured[str($memcg->css.cgroup->kn->name)] = count();
+	}
+	if ($tp->rcv_ssthresh <= 4 * $tp->advmss) {
+		@clamped[str($memcg->css.cgroup->kn->name)] = count();
+	}
+}
+
+interval:s:1
+{
+	time("%H:%M:%S\n");
+	print(@pkts); print(@pressured); print(@clamped);
+	clear(@pkts); clear(@pressured); clear(@clamped);
+}

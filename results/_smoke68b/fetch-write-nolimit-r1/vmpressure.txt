@@ -1,0 +1,555 @@
+Attaching 3 probes...
+T 1796199637
+
+
+
+
+T 1796199638
+
+
+
+
+T 1796199639
+
+
+
+
+T 1796199640
+
+
+
+
+T 1796199641
+
+
+
+
+T 1796199642
+
+
+
+
+T 1796199643
+
+
+
+
+T 1796199644
+
+
+
+
+T 1796199645
+
+
+
+
+T 1796199646
+
+
+
+
+T 1796199647
+
+
+
+
+T 1796199648
+
+
+
+
+T 1796199649
+
+
+
+
+T 1796199650
+
+
+
+
+T 1796199651
+
+
+
+
+T 1796199652
+
+
+
+
+T 1796199653
+
+
+
+
+T 1796199654
+
+
+
+
+T 1796199655
+
+
+
+
+T 1796199656
+
+
+
+
+T 1796199657
+
+
+
+
+T 1796199658
+
+
+
+
+T 1796199659
+
+
+
+
+T 1796199660
+
+
+
+
+T 1796199661
+
+
+
+
+T 1796199662
+
+
+
+
+T 1796199663
+
+
+
+
+T 1796199664
+
+
+
+
+T 1796199665
+
+
+
+
+T 1796199666
+
+
+
+
+T 1796199667
+
+
+
+
+T 1796199668
+
+
+
+
+T 1796199669
+
+
+
+
+T 1796199670
+
+
+
+
+T 1796199671
+
+
+
+
+T 1796199672
+
+
+
+
+T 1796199673
+
+
+
+
+T 1796199674
+@win[session-83.scope]: 1
+@win[app]: 5
+@win[fill]: 9
+
+@win_scanned[session-83.scope]: 512
+@win_scanned[app]: 7424
+@win_scanned[fill]: 111168
+@win_reclaimed[session-83.scope]: 512
+@win_reclaimed[app]: 7424
+@win_reclaimed[fill]: 111168
+T 1796199675
+@win[app]: 8
+@win[fill]: 8
+
+@win_scanned[app]: 20864
+@win_scanned[fill]: 86656
+@win_reclaimed[app]: 20864
+@win_reclaimed[fill]: 86656
+T 1796199676
+@win[app]: 8
+@win[fill]: 8
+
+@win_scanned[app]: 30212
+@win_scanned[fill]: 76608
+@win_reclaimed[app]: 30204
+@win_reclaimed[fill]: 76608
+T 1796199677
+@win[app]: 10
+@win[fill]: 10
+
+@win_scanned[app]: 50048
+@win_scanned[fill]: 83200
+@win_reclaimed[app]: 50048
+@win_reclaimed[fill]: 83200
+T 1796199678
+@win[app]: 9
+@win[fill]: 9
+
+@win_scanned[app]: 54980
+@win_scanned[fill]: 64640
+@win_reclaimed[app]: 54972
+@win_reclaimed[fill]: 64640
+T 1796199679
+@win[app]: 7
+@win[fill]: 7
+
+@win_scanned[fill]: 44480
+@win_scanned[app]: 48390
+@win_reclaimed[fill]: 44480
+@win_reclaimed[app]: 48378
+T 1796199680
+@win[app]: 8
+@win[fill]: 8
+
+@win_scanned[fill]: 45248
+@win_scanned[app]: 61004
+@win_reclaimed[fill]: 45248
+@win_reclaimed[app]: 60980
+T 1796199681
+@win[app]: 10
+@win[fill]: 10
+
+@win_scanned[fill]: 49152
+@win_scanned[app]: 83142
+@win_reclaimed[fill]: 49152
+@win_reclaimed[app]: 83130
+T 1796199682
+@win[app]: 7
+@win[fill]: 7
+
+@win_scanned[fill]: 30016
+@win_scanned[app]: 62408
+@win_reclaimed[fill]: 30016
+@win_reclaimed[app]: 62392
+T 1796199683
+@win[app]: 9
+@win[fill]: 9
+
+@win_scanned[fill]: 34240
+@win_scanned[app]: 84488
+@win_reclaimed[fill]: 34240
+@win_reclaimed[app]: 84472
+T 1796199684
+@win[app]: 10
+@win[fill]: 10
+
+@win_scanned[fill]: 32832
+@win_scanned[app]: 98824
+@win_reclaimed[fill]: 32832
+@win_reclaimed[app]: 98808
+T 1796199685
+@win[app]: 10
+@win[fill]: 10
+
+@win_scanned[fill]: 28160
+@win_scanned[app]: 103622
+@win_reclaimed[fill]: 28160
+@win_reclaimed[app]: 103610
+T 1796199686
+@win[app]: 10
+@win[fill]: 10
+
+@win_scanned[fill]: 24064
+@win_scanned[app]: 107468
+@win_reclaimed[fill]: 24064
+@win_reclaimed[app]: 107444
+T 1796199687
+@win[app]: 8
+@win[fill]: 8
+
+@win_scanned[fill]: 16704
+@win_scanned[app]: 88384
+@win_reclaimed[fill]: 16704
+@win_reclaimed[app]: 88384
+T 1796199688
+@win[app]: 10
+@win[fill]: 10
+
+@win_scanned[fill]: 18304
+@win_scanned[app]: 113216
+@win_reclaimed[fill]: 18304
+@win_reclaimed[app]: 113216
+T 1796199689
+@win[app]: 4
+@win[fill]: 4
+
+@win_scanned[fill]: 6528
+@win_scanned[app]: 46080
+@win_reclaimed[fill]: 6528
+@win_reclaimed[app]: 46080
+T 1796199690
+@win[app]: 3
+@win[fill]: 3
+
+@win_scanned[fill]: 4672
+@win_scanned[app]: 34816
+@win_reclaimed[fill]: 4672
+@win_reclaimed[app]: 34816
+T 1796199691
+@win[app]: 3
+@win[fill]: 3
+
+@win_scanned[fill]: 4416
+@win_scanned[app]: 34944
+@win_reclaimed[fill]: 4416
+@win_reclaimed[app]: 34944
+T 1796199692
+@win[app]: 5
+@win[fill]: 5
+
+@win_scanned[fill]: 6912
+@win_scanned[app]: 58688
+@win_reclaimed[fill]: 6912
+@win_reclaimed[app]: 58688
+T 1796199693
+@win[app]: 6
+@win[fill]: 6
+
+@win_scanned[fill]: 7616
+@win_scanned[app]: 71104
+@win_reclaimed[fill]: 7616
+@win_reclaimed[app]: 71104
+T 1796199694
+@win[app]: 6
+@win[fill]: 6
+
+@win_scanned[fill]: 6976
+@win_scanned[app]: 71744
+@win_reclaimed[fill]: 6976
+@win_reclaimed[app]: 71744
+T 1796199695
+@win[app]: 7
+@win[fill]: 7
+
+@win_scanned[fill]: 7360
+@win_scanned[app]: 84544
+@win_reclaimed[fill]: 7360
+@win_reclaimed[app]: 84544
+T 1796199696
+@win[app]: 7
+@win[fill]: 7
+
+@win_scanned[fill]: 6528
+@win_scanned[app]: 85248
+@win_reclaimed[fill]: 6528
+@win_reclaimed[app]: 85248
+T 1796199697
+@win[app]: 8
+@win[fill]: 8
+
+@win_scanned[fill]: 6720
+@win_scanned[app]: 98176
+@win_reclaimed[fill]: 6720
+@win_reclaimed[app]: 98176
+T 1796199698
+@win[session-86.scope]: 1
+@win[app]: 8
+@win[fill]: 8
+
+@win_scanned[session-86.scope]: 513
+@win_scanned[fill]: 5888
+@win_scanned[app]: 98560
+@win_reclaimed[session-86.scope]: 503
+@win_reclaimed[fill]: 5888
+@win_reclaimed[app]: 98560
+T 1796199699
+@win[session-86.scope]: 1
+@win[app]: 8
+@win[fill]: 8
+
+@win_scanned[session-86.scope]: 512
+@win_scanned[fill]: 5248
+@win_scanned[app]: 99008
+@win_reclaimed[session-86.scope]: 496
+@win_reclaimed[fill]: 5248
+@win_reclaimed[app]: 99008
+T 1796199700
+@win[session-86.scope]: 2
+@win[app]: 5
+@win[fill]: 5
+
+@win_scanned[session-86.scope]: 1823
+@win_scanned[fill]: 2944
+@win_scanned[app]: 62528
+@win_reclaimed[session-86.scope]: 1808
+@win_reclaimed[fill]: 2944
+@win_reclaimed[app]: 62528
+T 1796199701
+@win[app]: 7
+@win[fill]: 7
+
+@win_scanned[fill]: 3776
+@win_scanned[app]: 88384
+@win_reclaimed[fill]: 3776
+@win_reclaimed[app]: 88384
+T 1796199702
+@win[app]: 3
+@win[fill]: 3
+
+@win_scanned[fill]: 1536
+@win_scanned[app]: 37760
+@win_reclaimed[fill]: 1536
+@win_reclaimed[app]: 37760
+T 1796199703
+@win[fill]: 2
+@win[app]: 3
+
+@win_scanned[fill]: 1408
+@win_scanned[app]: 37824
+@win_reclaimed[fill]: 1408
+@win_reclaimed[app]: 37824
+T 1796199704
+@win[fill]: 1
+@win[app]: 2
+
+@win_scanned[fill]: 896
+@win_scanned[app]: 25216
+@win_reclaimed[fill]: 896
+@win_reclaimed[app]: 25216
+T 1796199705
+
+
+
+
+T 1796199706
+
+
+
+
+T 1796199707
+
+
+
+
+T 1796199708
+
+
+
+
+T 1796199709
+
+
+
+
+T 1796199710
+
+
+
+
+T 1796199711
+
+
+
+
+T 1796199712
+
+
+
+
+T 1796199713
+
+
+
+
+T 1796199714
+
+
+
+
+T 1796199715
+
+
+
+
+T 1796199716
+
+
+
+
+T 1796199717
+
+
+
+
+T 1796199718
+
+
+
+
+T 1796199719
+
+
+
+
+T 1796199720
+
+
+
+
+T 1796199721
+
+
+
+
+T 1796199722
+
+
+
+
+T 1796199723
+
+
+
+
+T 1796199724
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,299 @@
+{
+    "apiVersion": "v1",
+    "kind": "Pod",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Pod\",\"metadata\":{\"annotations\":{},\"labels\":{\"app\":\"cgtcp\"},\"name\":\"cgtcp-same\",\"namespace\":\"default\"},\"spec\":{\"containers\":[{\"args\":[\"python3 /cgtcp/scripts/lib/flow.py fetch --host \\\"$PEER\\\" --port 5201 --seconds 60 --out /out/flow.jsonl \\u0026\\nsleep 15\\npython3 /cgtcp/scripts/lib/churn.py anon --dir / --size-mib 400 --seconds 30 --out /out/churn0.jsonl \\u0026\\npython3 /cgtcp/scripts/lib/churn.py mmaphot --dir /fill --files 1 --seconds 30 --out /out/churn1.jsonl \\u0026\\nwait\\n\"],\"command\":[\"/bin/sh\",\"-c\"],\"env\":[{\"name\":\"PEER\",\"value\":\"10.135.0.20\"}],\"image\":\"python:3.13-slim\",\"name\":\"app\",\"resources\":{\"limits\":{\"memory\":\"512Mi\"},\"requests\":{\"cpu\":\"100m\",\"memory\":\"512Mi\"}},\"volumeMounts\":[{\"mountPath\":\"/cgtcp\",\"name\":\"code\",\"readOnly\":true},{\"mountPath\":\"/fill\",\"name\":\"fill\",\"readOnly\":true},{\"mountPath\":\"/out\",\"name\":\"out\"}]}],\"hostNetwork\":true,\"restartPolicy\":\"Never\",\"volumes\":[{\"hostPath\":{\"path\":\"/root/cgtcp\"},\"name\":\"code\"},{\"hostPath\":{\"path\":\"/var/tmp/cgtcp/fill\"},\"name\":\"fill\"},{\"hostPath\":{\"path\":\"/root/cgtcp/results/_smokek8s/k8s-same-r0\",\"type\":\"DirectoryOrCreate\"},\"name\":\"out\"}]}}\n"
+        },
+        "creationTimestamp": "2026-12-02T08:54:49Z",
+        "generation": 1,
+        "labels": {
+            "app": "cgtcp"
+        },
+        "name": "cgtcp-same",
+        "namespace": "default",
+        "resourceVersion": "552",
+        "uid": "e60469af-4249-4a95-9dc1-718b0192e51f"
+    },
+    "spec": {
+        "containers": [
+            {
+                "args": [
+                    "python3 /cgtcp/scripts/lib/flow.py fetch --host \"$PEER\" --port 5201 --seconds 60 --out /out/flow.jsonl \u0026\nsleep 15\npython3 /cgtcp/scripts/lib/churn.py anon --dir / --size-mib 400 --seconds 30 --out /out/churn0.jsonl \u0026\npython3 /cgtcp/scripts/lib/churn.py mmaphot --dir /fill --files 1 --seconds 30 --out /out/churn1.jsonl \u0026\nwait\n"
+                ],
+                "command": [
+                    "/bin/sh",
+                    "-c"
+                ],
+                "env": [
+                    {
+                        "name": "PEER",
+                        "value": "10.135.0.20"
+                    }
+                ],
+                "image": "python:3.13-slim",
+                "imagePullPolicy": "IfNotPresent",
+                "name": "app",
+                "resources": {
+                    "limits": {
+                        "memory": "512Mi"
+                    },
+                    "requests": {
+                        "cpu": "100m",
+                        "memory": "512Mi"
+                    }
+                },
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "volumeMounts": [
+                    {
+                        "mountPath": "/cgtcp",
+                        "name": "code",
+                        "readOnly": true
+                    },
+                    {
+                        "mountPath": "/fill",
+                        "name": "fill",
+                        "readOnly": true
+                    },
+                    {
+                        "mountPath": "/out",
+                        "name": "out"
+                    },
+                    {
+                        "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                        "name": "kube-api-access-4d98t",
+                        "readOnly": true
+                    }
+                ]
+            }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "enableServiceLinks": true,
+        "hostNetwork": true,
+        "nodeName": "cgtcp-lab-k8s",
+        "preemptionPolicy": "PreemptLowerPriority",
+        "priority": 0,
+        "restartPolicy": "Never",
+        "schedulerName": "default-scheduler",
+        "securityContext": {},
+        "serviceAccount": "default",
+        "serviceAccountName": "default",
+        "terminationGracePeriodSeconds": 30,
+        "tolerations": [
+            {
+                "effect": "NoExecute",
+                "key": "node.kubernetes.io/not-ready",
+                "operator": "Exists",
+                "tolerationSeconds": 300
+            },
+            {
+                "effect": "NoExecute",
+                "key": "node.kubernetes.io/unreachable",
+                "operator": "Exists",
+                "tolerationSeconds": 300
+            }
+        ],
+        "volumes": [
+            {
+                "hostPath": {
+                    "path": "/root/cgtcp",
+                    "type": ""
+                },
+                "name": "code"
+            },
+            {
+                "hostPath": {
+                    "path": "/var/tmp/cgtcp/fill",
+                    "type": ""
+                },
+                "name": "fill"
+            },
+            {
+                "hostPath": {
+                    "path": "/root/cgtcp/results/_smokek8s/k8s-same-r0",
+                    "type": "DirectoryOrCreate"
+                },
+                "name": "out"
+            },
+            {
+                "name": "kube-api-access-4d98t",
+                "projected": {
+                    "defaultMode": 420,
+                    "sources": [
+                        {
+                            "serviceAccountToken": {
+                                "expirationSeconds": 3607,
+                                "path": "token"
+                            }
+                        },
+                        {
+                            "configMap": {
+                                "items": [
+                                    {
+                                        "key": "ca.crt",
+                                        "path": "ca.crt"
+                                    }
+                                ],
+                                "name": "kube-root-ca.crt"
+                            }
+                        },
+                        {
+                            "downwardAPI": {
+                                "items": [
+                                    {
+                                        "fieldRef": {
+                                            "apiVersion": "v1",
+                                            "fieldPath": "metadata.namespace"
+                                        },
+                                        "path": "namespace"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    "status": {
+        "allocatedResources": {
+            "cpu": "100m",
+            "memory": "512Mi"
+        },
+        "conditions": [
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-02T08:55:53Z",
+                "message": "pod sandbox is not ready",
+                "observedGeneration": 1,
+                "reason": "PodSandboxNotReady",
+                "status": "False",
+                "type": "PodReadyToStartContainers"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-02T08:54:50Z",
+                "observedGeneration": 1,
+                "reason": "PodCompleted",
+                "status": "True",
+                "type": "Initialized"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-02T08:55:51Z",
+                "observedGeneration": 1,
+                "reason": "PodCompleted",
+                "status": "False",
+                "type": "Ready"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-02T08:55:51Z",
+                "observedGeneration": 1,
+                "reason": "PodCompleted",
+                "status": "False",
+                "type": "ContainersReady"
+            },
+            {
+                "lastProbeTime": null,
+                "lastTransitionTime": "2026-12-02T08:54:50Z",
+                "observedGeneration": 1,
+                "status": "True",
+                "type": "PodScheduled"
+            }
+        ],
+        "containerStatuses": [
+            {
+                "allocatedResources": {
+                    "cpu": "100m",
+                    "memory": "512Mi"
+                },
+                "containerID": "containerd://ddc1f3f1b59751bd4ee1038b4c60815de29b0d8533b3a913cbb0270981f702e0",
+                "image": "docker.io/library/python:3.13-slim",
+                "imageID": "sha256:1027b00b5e347f838a953a6788820eaa24d51a61a13570020011bb85b86ae598",
+                "lastState": {},
+                "name": "app",
+                "ready": false,
+                "resources": {
+                    "limits": {
+                        "memory": "512Mi"
+                    },
+                    "requests": {
+                        "cpu": "100m",
+                        "memory": "512Mi"
+                    }
+                },
+                "restartCount": 0,
+                "started": false,
+                "state": {
+                    "terminated": {
+                        "containerID": "containerd://ddc1f3f1b59751bd4ee1038b4c60815de29b0d8533b3a913cbb0270981f702e0",
+                        "exitCode": 0,
+                        "finishedAt": "2026-12-02T08:55:51Z",
+                        "reason": "Completed",
+                        "startedAt": "2026-12-02T08:54:50Z"
+                    }
+                },
+                "user": {
+                    "linux": {
+                        "gid": 0,
+                        "supplementalGroups": [
+                            0
+                        ],
+                        "uid": 0
+                    }
+                },
+                "volumeMounts": [
+                    {
+                        "mountPath": "/cgtcp",
+                        "name": "code",
+                        "readOnly": true,
+                        "recursiveReadOnly": "Disabled"
+                    },
+                    {
+                        "mountPath": "/fill",
+                        "name": "fill",
+                        "readOnly": true,
+                        "recursiveReadOnly": "Disabled"
+                    },
+                    {
+                        "mountPath": "/out",
+                        "name": "out"
+                    },
+                    {
+                        "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                        "name": "kube-api-access-4d98t",
+                        "readOnly": true,
+                        "recursiveReadOnly": "Disabled"
+                    }
+                ]
+            }
+        ],
+        "hostIP": "159.65.120.128",
+        "hostIPs": [
+            {
+                "ip": "159.65.120.128"
+            }
+        ],
+        "observedGeneration": 1,
+        "phase": "Succeeded",
+        "podIP": "159.65.120.128",
+        "podIPs": [
+            {
+                "ip": "159.65.120.128"
+            }
+        ],
+        "qosClass": "Burstable",
+        "resources": {
+            "limits": {
+                "memory": "512Mi"
+            },
+            "requests": {
+                "cpu": "79m",
+                "memory": "512Mi"
+            }
+        },
+        "startTime": "2026-12-02T08:54:50Z"
+    }
+}

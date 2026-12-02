@@ -1,0 +1,36 @@
+{
+ "run": "serve-thrash-root-r2",
+ "config": "serve-thrash-root",
+ "rep": 2,
+ "spec": {
+  "dir": "send",
+  "pattern": "serve",
+  "where": "root",
+  "churn": "anon400+mmaphot",
+  "limit": [
+   "memory.high",
+   536870912
+  ],
+  "hot_files": 1
+ },
+ "code": "d03a9d6763db1ca9",
+ "kernel": "6.8.0-149-generic",
+ "t0_epoch": 1796202545.2064648,
+ "churn_started_t": 15.01503610610962,
+ "churn_start": 15,
+ "churn_seconds": 30,
+ "seconds": 60,
+ "flow_cg": "/sys/fs/cgroup",
+ "churn_cg": "/sys/fs/cgroup/cgtcp/run/churn",
+ "tcp_rmem": "4096\t131072\t6291456",
+ "lru_gen": "0x0007",
+ "traced": true,
+ "exit": {
+  "flow": 0,
+  "peer": 0,
+  "churn": [
+   0,
+   0
+  ]
+ }
+}

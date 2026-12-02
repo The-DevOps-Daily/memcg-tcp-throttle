@@ -1,0 +1,29 @@
+$ uname -r
+6.8.0-149-generic
+
+$ nstat -az TcpExtTCPMemoryPressures
+#kernel
+TcpExtTCPMemoryPressures        0                  0.0
+
+$ grep -E '^(high|max|sock_throttled) ' /sys/fs/cgroup/cgtcp/run/app/memory.events
+high 0
+max 0
+
+$ grep -E '^(pgscan|pgsteal) ' /sys/fs/cgroup/cgtcp/run/app/memory.stat
+pgscan 0
+pgsteal 0
+
+$ cat /sys/fs/cgroup/cgtcp/run/app/memory.pressure
+some avg10=0.00 avg60=0.00 avg300=0.00 total=0
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+
+$ detect/clamped-sockets.sh 'dport = :5201'
+
+$ timeout 4 bpftrace detect/sockpress.bt 2>&1 | grep -E '^[0-9:]+$|\[app\]'
+09:35:34
+@pkts[app]: 3193
+09:35:35
+@pkts[app]: 3633
+@pkts[app]: 1076
+
+demo run exit: 0

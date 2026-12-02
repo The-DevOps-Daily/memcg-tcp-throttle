@@ -1,0 +1,32 @@
+{
+ "run": "fetch-write-nolimit-root-r2",
+ "config": "fetch-write-nolimit-root",
+ "rep": 2,
+ "spec": {
+  "dir": "recv",
+  "pattern": "fetch",
+  "where": "root",
+  "churn": "write",
+  "limit": null,
+  "prefill": true
+ },
+ "code": "d03a9d6763db1ca9",
+ "kernel": "6.8.0-149-generic",
+ "t0_epoch": 1796202365.0899374,
+ "churn_started_t": 15.01057505607605,
+ "churn_start": 15,
+ "churn_seconds": 30,
+ "seconds": 60,
+ "flow_cg": "/sys/fs/cgroup",
+ "churn_cg": "/sys/fs/cgroup/cgtcp/run/churn",
+ "tcp_rmem": "4096\t131072\t6291456",
+ "lru_gen": "0x0007",
+ "traced": true,
+ "exit": {
+  "flow": 0,
+  "peer": 0,
+  "churn": [
+   0
+  ]
+ }
+}

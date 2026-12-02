@@ -1,0 +1,24 @@
+$ uname -r
+7.0.0-43-generic
+
+$ nstat -az TcpExtTCPMemoryPressures
+#kernel
+TcpExtTCPMemoryPressures        0                  0.0
+
+$ grep -E '^(high|max|sock_throttled) ' /sys/fs/cgroup/cgtcp/run/app/memory.events
+high 2453
+max 0
+sock_throttled 420
+
+$ grep -E '^(pgscan|pgsteal) ' /sys/fs/cgroup/cgtcp/run/app/memory.stat
+pgscan 2250606
+pgsteal 1226228
+
+$ cat /sys/fs/cgroup/cgtcp/run/app/memory.pressure
+some avg10=12.67 avg60=2.50 avg300=0.53 total=1844650
+full avg10=12.67 avg60=2.50 avg300=0.53 total=1840669
+
+$ detect/clamped-sockets.sh 'dport = :5201'
+CLAMPED  rcv_ssthresh=5792 advmss=1448 bytes_received=3620136 10.135.0.8:53488 -> 10.135.0.15:5201  cgroup=/cgtcp/run/app
+
+demo run exit: 0

@@ -1,0 +1,365 @@
+================ v6.8
+### v6.8 mm/vmpressure.c /vmpressure_win =|vmpressure_level_med =|mem_cgroup_is_root\(memcg\)|level > VMPRESSURE_LOW|socket_pressure/
+38:static const unsigned long vmpressure_win = SWAP_CLUSTER_MAX * 16;
+39-
+--
+46:static const unsigned int vmpressure_level_med = 60;
+47-static const unsigned int vmpressure_level_critical = 95;
+--
+295:		if (!memcg || mem_cgroup_is_root(memcg))
+296-			return;
+--
+310:		if (level > VMPRESSURE_LOW) {
+311-			/*
+--
+319:			WRITE_ONCE(memcg->socket_pressure, jiffies + HZ);
+320-		}
+
+### v6.8 include/net/tcp.h /static inline void tcp_adjust_rcv_ssthresh/
+1532:static inline void tcp_adjust_rcv_ssthresh(struct sock *sk)
+1533-{
+1534-	__tcp_adjust_rcv_ssthresh(sk, 4U * tcp_sk(sk)->advmss);
+1535-}
+
+### v6.8 include/net/tcp.h /static inline bool tcp_under_memory_pressure/
+272:static inline bool tcp_under_memory_pressure(const struct sock *sk)
+273-{
+274-	if (mem_cgroup_sockets_enabled && sk->sk_memcg &&
+275-	    mem_cgroup_under_socket_pressure(sk->sk_memcg))
+276-		return true;
+277-
+278-	return READ_ONCE(tcp_memory_pressure);
+279-}
+280-/*
+281- * The next routines deal with comparing 32 bit unsigned ints
+282- * and worry about wraparound (automatic with unsigned arithmetic).
+
+### v6.8 net/ipv4/tcp_input.c /room = min_t\(int, tp->window_clamp/
+516:	room = min_t(int, tp->window_clamp, tcp_space(sk)) - tp->rcv_ssthresh;
+517-
+518-	if (room <= 0)
+519-		return;
+520-
+521-	/* Check #1 */
+522-	if (!tcp_under_memory_pressure(sk)) {
+
+### v6.8 net/ipv4/tcp_input.c /Under pressure:/
+540:		/* Under pressure:
+541-		 * Adjust rcv_ssthresh according to reserved mem
+542-		 */
+543-		tcp_adjust_rcv_ssthresh(sk);
+544-	}
+
+### v6.8 net/ipv4/tcp_input.c /static bool tcp_should_expand_sndbuf/
+5582:static bool tcp_should_expand_sndbuf(struct sock *sk)
+5583-{
+5584-	const struct tcp_sock *tp = tcp_sk(sk);
+5585-
+5586-	/* If the user specified a specific send buffer setting, do
+5587-	 * not modify it.
+5588-	 */
+5589-	if (sk->sk_userlocks & SOCK_SNDBUF_LOCK)
+5590-		return false;
+5591-
+5592-	/* If we are under global TCP memory pressure, do not expand.  */
+5593-	if (tcp_under_memory_pressure(sk)) {
+5594-		int unused_mem = sk_unused_reserved_mem(sk);
+5595-
+5596-		/* Adjust sndbuf according to reserved mem. But make sure
+
+### v6.8 include/linux/memcontrol.h /MEMCG_SOCK_THROTTLED|socket_pressure = jiffies \+ HZ|jiffies_64\(\) \+ HZ/
+(no match)
+
+### v6.8 include/linux/memcontrol.h /static inline bool mem_cgroup_under_socket_pressure/
+1771:static inline bool mem_cgroup_under_socket_pressure(struct mem_cgroup *memcg)
+1772-{
+1773-	if (!cgroup_subsys_on_dfl(memory_cgrp_subsys))
+1774-		return !!memcg->tcpmem_pressure;
+1775-	do {
+1776-		if (time_before(jiffies, READ_ONCE(memcg->socket_pressure)))
+1777-			return true;
+1778-	} while ((memcg = parent_mem_cgroup(memcg)));
+1779-	return false;
+1780-}
+1781-
+1782-int alloc_shrinker_info(struct mem_cgroup *memcg);
+1783-void free_shrinker_info(struct mem_cgroup *memcg);
+--
+1790:static inline bool mem_cgroup_under_socket_pressure(struct mem_cgroup *memcg)
+1791-{
+1792-	return false;
+1793-}
+1794-
+1795-static inline void set_shrinker_bit(struct mem_cgroup *memcg,
+1796-				    int nid, int shrinker_id)
+1797-{
+1798-}
+1799-#endif
+1800-
+1801-#ifdef CONFIG_MEMCG_KMEM
+1802-bool mem_cgroup_kmem_disabled(void);
+
+### v6.8 include/net/sock.h /MEMCG_SOCK_THROTTLED/
+(no match)
+
+### v6.8 Documentation/admin-guide/cgroup-v2.rst /sock_throttled/
+(no match)
+
+================ v6.19
+### v6.19 mm/vmpressure.c /vmpressure_win =|vmpressure_level_med =|mem_cgroup_is_root\(memcg\)|level > VMPRESSURE_LOW|socket_pressure/
+38:static const unsigned long vmpressure_win = SWAP_CLUSTER_MAX * 16;
+39-
+--
+46:static const unsigned int vmpressure_level_med = 60;
+47-static const unsigned int vmpressure_level_critical = 95;
+--
+295:		if (!memcg || mem_cgroup_is_root(memcg))
+296-			return;
+--
+310:		if (level > VMPRESSURE_LOW) {
+311-			/*
+--
+319:			mem_cgroup_set_socket_pressure(memcg);
+320-		}
+
+### v6.19 include/net/tcp.h /static inline void tcp_adjust_rcv_ssthresh/
+1678:static inline void tcp_adjust_rcv_ssthresh(struct sock *sk)
+1679-{
+1680-	__tcp_adjust_rcv_ssthresh(sk, 4U * tcp_sk(sk)->advmss);
+1681-}
+
+### v6.19 include/net/tcp.h /static inline bool tcp_under_memory_pressure/
+300:static inline bool tcp_under_memory_pressure(const struct sock *sk)
+301-{
+302-	if (mem_cgroup_sk_enabled(sk) &&
+303-	    mem_cgroup_sk_under_memory_pressure(sk))
+304-		return true;
+305-
+306-	if (sk->sk_bypass_prot_mem)
+307-		return false;
+308-
+309-	return READ_ONCE(tcp_memory_pressure);
+310-}
+
+### v6.19 net/ipv4/tcp_input.c /room = min_t\(int, tp->window_clamp/
+688:	room = min_t(int, tp->window_clamp, tcp_space(sk)) - tp->rcv_ssthresh;
+689-
+690-	if (room <= 0)
+691-		return;
+692-
+693-	/* Check #1 */
+694-	if (!tcp_under_memory_pressure(sk)) {
+
+### v6.19 net/ipv4/tcp_input.c /Under pressure:/
+712:		/* Under pressure:
+713-		 * Adjust rcv_ssthresh according to reserved mem
+714-		 */
+715-		tcp_adjust_rcv_ssthresh(sk);
+716-	}
+
+### v6.19 net/ipv4/tcp_input.c /static bool tcp_should_expand_sndbuf/
+5825:static bool tcp_should_expand_sndbuf(struct sock *sk)
+5826-{
+5827-	const struct tcp_sock *tp = tcp_sk(sk);
+5828-
+5829-	/* If the user specified a specific send buffer setting, do
+5830-	 * not modify it.
+5831-	 */
+5832-	if (sk->sk_userlocks & SOCK_SNDBUF_LOCK)
+5833-		return false;
+5834-
+5835-	/* If we are under global TCP memory pressure, do not expand.  */
+5836-	if (tcp_under_memory_pressure(sk)) {
+5837-		int unused_mem = sk_unused_reserved_mem(sk);
+5838-
+5839-		/* Adjust sndbuf according to reserved mem. But make sure
+
+### v6.19 include/linux/memcontrol.h /MEMCG_SOCK_THROTTLED|socket_pressure = jiffies \+ HZ|jiffies_64\(\) \+ HZ/
+55:	MEMCG_SOCK_THROTTLED,
+--
+1586:	u64 val = get_jiffies_64() + HZ;
+
+### v6.19 include/linux/memcontrol.h /static inline bool mem_cgroup_under_socket_pressure/
+(no match)
+
+### v6.19 include/net/sock.h /MEMCG_SOCK_THROTTLED/
+2668:					   MEMCG_SOCK_THROTTLED);
+2669-			return true;
+
+### v6.19 Documentation/admin-guide/cgroup-v2.rst /sock_throttled/
+1516:          sock_throttled
+1517-                The number of times network sockets associated with
+1518-                this cgroup are throttled.
+
+================ v7.0
+### v7.0 mm/vmpressure.c /vmpressure_win =|vmpressure_level_med =|mem_cgroup_is_root\(memcg\)|level > VMPRESSURE_LOW|socket_pressure/
+38:static const unsigned long vmpressure_win = SWAP_CLUSTER_MAX * 16;
+39-
+--
+46:static const unsigned int vmpressure_level_med = 60;
+47-static const unsigned int vmpressure_level_critical = 95;
+--
+295:		if (!memcg || mem_cgroup_is_root(memcg))
+296-			return;
+--
+310:		if (level > VMPRESSURE_LOW) {
+311-			/*
+--
+319:			mem_cgroup_set_socket_pressure(memcg);
+320-		}
+
+### v7.0 include/net/tcp.h /static inline void tcp_adjust_rcv_ssthresh/
+1739:static inline void tcp_adjust_rcv_ssthresh(struct sock *sk)
+1740-{
+1741-	__tcp_adjust_rcv_ssthresh(sk, 4U * tcp_sk(sk)->advmss);
+1742-}
+
+### v7.0 include/net/tcp.h /static inline bool tcp_under_memory_pressure/
+301:static inline bool tcp_under_memory_pressure(const struct sock *sk)
+302-{
+303-	if (mem_cgroup_sk_enabled(sk) &&
+304-	    mem_cgroup_sk_under_memory_pressure(sk))
+305-		return true;
+306-
+307-	if (sk->sk_bypass_prot_mem)
+308-		return false;
+309-
+310-	return READ_ONCE(tcp_memory_pressure);
+311-}
+
+### v7.0 net/ipv4/tcp_input.c /room = min_t\(int, tp->window_clamp/
+706:	room = min_t(int, tp->window_clamp, tcp_space(sk)) - tp->rcv_ssthresh;
+707-
+708-	if (room <= 0)
+709-		return;
+710-
+711-	/* Check #1 */
+712-	if (!tcp_under_memory_pressure(sk)) {
+
+### v7.0 net/ipv4/tcp_input.c /Under pressure:/
+730:		/* Under pressure:
+731-		 * Adjust rcv_ssthresh according to reserved mem
+732-		 */
+733-		tcp_adjust_rcv_ssthresh(sk);
+734-	}
+
+### v7.0 net/ipv4/tcp_input.c /static bool tcp_should_expand_sndbuf/
+6059:static bool tcp_should_expand_sndbuf(struct sock *sk)
+6060-{
+6061-	const struct tcp_sock *tp = tcp_sk(sk);
+6062-
+6063-	/* If the user specified a specific send buffer setting, do
+6064-	 * not modify it.
+6065-	 */
+6066-	if (sk->sk_userlocks & SOCK_SNDBUF_LOCK)
+6067-		return false;
+6068-
+6069-	/* If we are under global TCP memory pressure, do not expand.  */
+6070-	if (tcp_under_memory_pressure(sk)) {
+6071-		int unused_mem = sk_unused_reserved_mem(sk);
+6072-
+6073-		/* Adjust sndbuf according to reserved mem. But make sure
+
+### v7.0 include/linux/memcontrol.h /MEMCG_SOCK_THROTTLED|socket_pressure = jiffies \+ HZ|jiffies_64\(\) \+ HZ/
+55:	MEMCG_SOCK_THROTTLED,
+--
+1600:	u64 val = get_jiffies_64() + HZ;
+
+### v7.0 include/linux/memcontrol.h /static inline bool mem_cgroup_under_socket_pressure/
+(no match)
+
+### v7.0 include/net/sock.h /MEMCG_SOCK_THROTTLED/
+2677:					   MEMCG_SOCK_THROTTLED);
+2678-			return true;
+
+### v7.0 Documentation/admin-guide/cgroup-v2.rst /sock_throttled/
+1513:          sock_throttled
+1514-                The number of times network sockets associated with
+1515-                this cgroup are throttled.
+
+================ v7.3
+### v7.3 mm/vmpressure.c /vmpressure_win =|vmpressure_level_med =|mem_cgroup_is_root\(memcg\)|level > VMPRESSURE_LOW|socket_pressure/
+37:const unsigned long vmpressure_win = SWAP_CLUSTER_MAX * 16;
+38-
+--
+45:static const unsigned int vmpressure_level_med = 60;
+46-static const unsigned int vmpressure_level_critical = 95;
+--
+159:		if (!memcg || mem_cgroup_is_root(memcg))
+160-			return;
+--
+182:		if (level > VMPRESSURE_LOW && order <= PAGE_ALLOC_COSTLY_ORDER) {
+183-			/*
+--
+191:			mem_cgroup_set_socket_pressure(memcg);
+192-		}
+
+### v7.3 include/net/tcp.h /static inline void tcp_adjust_rcv_ssthresh/
+1800:static inline void tcp_adjust_rcv_ssthresh(struct sock *sk)
+1801-{
+1802-	__tcp_adjust_rcv_ssthresh(sk, 4U * tcp_sk(sk)->advmss);
+1803-}
+
+### v7.3 include/net/tcp.h /static inline bool tcp_under_memory_pressure/
+299:static inline bool tcp_under_memory_pressure(const struct sock *sk)
+300-{
+301-	if (mem_cgroup_sk_enabled(sk) &&
+302-	    mem_cgroup_sk_under_memory_pressure(sk))
+303-		return true;
+304-
+305-	if (sk->sk_bypass_prot_mem)
+306-		return false;
+307-
+308-	return READ_ONCE(tcp_memory_pressure);
+309-}
+
+### v7.3 net/ipv4/tcp_input.c /room = min_t\(int, tp->window_clamp/
+706:	room = min_t(int, tp->window_clamp, tcp_space(sk)) - tp->rcv_ssthresh;
+707-
+708-	if (room <= 0)
+709-		return;
+710-
+711-	/* Check #1 */
+712-	if (!tcp_under_memory_pressure(sk)) {
+
+### v7.3 net/ipv4/tcp_input.c /Under pressure:/
+730:		/* Under pressure:
+731-		 * Adjust rcv_ssthresh according to reserved mem
+732-		 */
+733-		tcp_adjust_rcv_ssthresh(sk);
+734-	}
+
+### v7.3 net/ipv4/tcp_input.c /static bool tcp_should_expand_sndbuf/
+6046:static bool tcp_should_expand_sndbuf(struct sock *sk)
+6047-{
+6048-	const struct tcp_sock *tp = tcp_sk(sk);
+6049-
+6050-	/* If the user specified a specific send buffer setting, do
+6051-	 * not modify it.
+6052-	 */
+6053-	if (sk->sk_userlocks & SOCK_SNDBUF_LOCK)
+6054-		return false;
+6055-
+6056-	/* If we are under global TCP memory pressure, do not expand.  */
+6057-	if (tcp_under_memory_pressure(sk)) {
+6058-		int unused_mem = sk_unused_reserved_mem(sk);
+6059-
+6060-		/* Adjust sndbuf according to reserved mem. But make sure
+
+### v7.3 include/linux/memcontrol.h /MEMCG_SOCK_THROTTLED|socket_pressure = jiffies \+ HZ|jiffies_64\(\) \+ HZ/
+56:	MEMCG_SOCK_THROTTLED,
+--
+1646:	u64 val = get_jiffies_64() + HZ;
+
+### v7.3 include/linux/memcontrol.h /static inline bool mem_cgroup_under_socket_pressure/
+(no match)
+
+### v7.3 include/net/sock.h /MEMCG_SOCK_THROTTLED/
+2717:					   MEMCG_SOCK_THROTTLED);
+2718-			return true;
+
+### v7.3 Documentation/admin-guide/cgroup-v2.rst /sock_throttled/
+1540:          sock_throttled
+1541-                The number of times network sockets associated with
+1542-                this cgroup are throttled.
+

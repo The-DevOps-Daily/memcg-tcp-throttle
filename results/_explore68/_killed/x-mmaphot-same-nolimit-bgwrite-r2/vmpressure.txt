@@ -1,0 +1,242 @@
+Attaching 3 probes...
+T 1796199047
+
+
+
+
+T 1796199048
+
+
+
+
+T 1796199049
+
+
+
+
+T 1796199050
+
+
+
+
+T 1796199051
+
+
+
+
+T 1796199052
+
+
+
+
+T 1796199053
+
+
+
+
+T 1796199054
+
+
+
+
+T 1796199055
+
+
+
+
+T 1796199056
+
+
+
+
+T 1796199057
+
+
+
+
+T 1796199058
+
+
+
+
+T 1796199059
+
+
+
+
+T 1796199060
+
+
+
+
+T 1796199061
+
+
+
+
+T 1796199062
+
+
+
+
+T 1796199063
+@win[fwupd.service]: 2
+@win[fill]: 11
+@pressure_win[fwupd.service]: 2
+@pressure_win[fill]: 8
+@win_scanned[fwupd.service]: 1216
+@win_scanned[fill]: 123840
+@win_reclaimed[fwupd.service]: 9
+@win_reclaimed[fill]: 58363
+T 1796199064
+@win[fill]: 6
+
+@win_scanned[fill]: 70720
+@win_reclaimed[fill]: 70720
+T 1796199065
+@win[fill]: 6
+
+@win_scanned[fill]: 64384
+@win_reclaimed[fill]: 64384
+T 1796199066
+@win[fill]: 7
+
+@win_scanned[fill]: 67968
+@win_reclaimed[fill]: 67968
+T 1796199067
+@win[fill]: 8
+
+@win_scanned[fill]: 69184
+@win_reclaimed[fill]: 69184
+T 1796199068
+@win[fill]: 11
+
+@win_scanned[fill]: 82048
+@win_reclaimed[fill]: 82048
+T 1796199069
+@win[fill]: 16
+
+@win_scanned[fill]: 97024
+@win_reclaimed[fill]: 97024
+T 1796199070
+@win[fill]: 19
+
+@win_scanned[fill]: 88064
+@win_reclaimed[fill]: 88064
+T 1796199071
+@win[fill]: 22
+
+@win_scanned[fill]: 92672
+@win_reclaimed[fill]: 92672
+T 1796199072
+@win[driver]: 1
+@win[ldconfig.service]: 1
+@win[fwupd-refresh.service]: 1
+@win[session-52.scope]: 1
+@win[bg]: 5
+@win[fill]: 16
+@pressure_win[ldconfig.service]: 1
+@win_scanned[driver]: 512
+@win_scanned[ldconfig.service]: 613
+@win_scanned[session-52.scope]: 661
+@win_scanned[fwupd-refresh.service]: 919
+@win_scanned[fill]: 42560
+@win_scanned[bg]: 64550
+@win_reclaimed[ldconfig.service]: 1
+@win_reclaimed[fwupd-refresh.service]: 416
+@win_reclaimed[driver]: 512
+@win_reclaimed[session-52.scope]: 635
+@win_reclaimed[fill]: 42560
+@win_reclaimed[bg]: 64537
+T 1796199073
+@win[cloud-final.service]: 1
+@win[fill]: 8
+@win[bg]: 8
+@pressure_win[cloud-final.service]: 1
+@win_scanned[cloud-final.service]: 512
+@win_scanned[fill]: 14144
+@win_scanned[bg]: 90694
+@win_reclaimed[cloud-final.service]: 0
+@win_reclaimed[fill]: 14144
+@win_reclaimed[bg]: 90682
+T 1796199074
+@win[fill]: 8
+@win[bg]: 8
+
+@win_scanned[fill]: 12480
+@win_scanned[bg]: 92616
+@win_reclaimed[fill]: 12480
+@win_reclaimed[bg]: 92600
+T 1796199075
+@win[fill]: 9
+@win[bg]: 9
+
+@win_scanned[fill]: 12288
+@win_scanned[bg]: 105608
+@win_reclaimed[fill]: 12288
+@win_reclaimed[bg]: 105592
+T 1796199076
+@win[fill]: 7
+@win[bg]: 7
+
+@win_scanned[fill]: 8448
+@win_scanned[bg]: 82884
+@win_reclaimed[fill]: 8448
+@win_reclaimed[bg]: 82876
+T 1796199077
+@win[fill]: 6
+@win[bg]: 9
+
+@win_scanned[fill]: 6273
+@win_scanned[bg]: 108040
+@win_reclaimed[fill]: 6273
+@win_reclaimed[bg]: 108024
+T 1796199078
+@win[bg]: 6
+
+@win_scanned[bg]: 71812
+@win_reclaimed[bg]: 71804
+T 1796199079
+@win[bg]: 8
+
+@win_scanned[bg]: 96264
+@win_reclaimed[bg]: 96248
+T 1796199080
+@win[bg]: 7
+
+@win_scanned[bg]: 84100
+@win_reclaimed[bg]: 84092
+T 1796199081
+@win[bg]: 7
+
+@win_scanned[bg]: 84162
+@win_reclaimed[bg]: 84158
+T 1796199082
+@win[bg]: 3
+
+@win_scanned[bg]: 35968
+@win_reclaimed[bg]: 35968
+T 1796199083
+
+
+
+
+T 1796199084
+
+
+
+
+T 1796199085
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,445 @@
+Attaching 3 probes...
+T 1796201857
+
+
+
+
+T 1796201858
+
+
+
+
+T 1796201859
+
+
+
+
+T 1796201860
+
+
+
+
+T 1796201861
+
+
+
+
+T 1796201862
+
+
+
+
+T 1796201863
+
+
+
+
+T 1796201864
+
+
+
+
+T 1796201865
+
+
+
+
+T 1796201866
+
+
+
+
+T 1796201867
+
+
+
+
+T 1796201868
+
+
+
+
+T 1796201869
+
+
+
+
+T 1796201870
+
+
+
+
+T 1796201871
+
+
+
+
+T 1796201872
+
+
+
+
+T 1796201873
+
+
+
+
+T 1796201874
+
+
+
+
+T 1796201875
+
+
+
+
+T 1796201876
+
+
+
+
+T 1796201877
+
+
+
+
+T 1796201878
+
+
+
+
+T 1796201879
+
+
+
+
+T 1796201880
+
+
+
+
+T 1796201881
+
+
+
+
+T 1796201882
+
+
+
+
+T 1796201883
+
+
+
+
+T 1796201884
+
+
+
+
+T 1796201885
+
+
+
+
+T 1796201886
+
+
+
+
+T 1796201887
+
+
+
+
+T 1796201888
+
+
+
+
+T 1796201889
+
+
+
+
+T 1796201890
+
+
+
+
+T 1796201891
+
+
+
+
+T 1796201892
+
+
+
+
+T 1796201893
+
+
+
+
+T 1796201894
+@win[app]: 68
+@pressure_win[app]: 17
+@win_scanned[app]: 85736
+@win_reclaimed[app]: 44820
+T 1796201895
+@win[app]: 122
+@pressure_win[app]: 14
+@win_scanned[app]: 100470
+@win_reclaimed[app]: 55429
+T 1796201896
+@win[app]: 149
+@pressure_win[app]: 24
+@win_scanned[app]: 138236
+@win_reclaimed[app]: 70806
+T 1796201897
+@win[app]: 125
+@pressure_win[app]: 26
+@win_scanned[app]: 133144
+@win_reclaimed[app]: 65698
+T 1796201898
+@win[app]: 149
+@pressure_win[app]: 26
+@win_scanned[app]: 134319
+@win_reclaimed[app]: 66643
+T 1796201899
+@win[app]: 129
+@pressure_win[app]: 32
+@win_scanned[app]: 131132
+@win_reclaimed[app]: 63515
+T 1796201900
+@win[app]: 132
+@pressure_win[app]: 19
+@win_scanned[app]: 102993
+@win_reclaimed[app]: 57968
+T 1796201901
+@win[app]: 129
+@pressure_win[app]: 29
+@win_scanned[app]: 121636
+@win_reclaimed[app]: 54012
+T 1796201902
+@win[app]: 115
+@pressure_win[app]: 17
+@win_scanned[app]: 95458
+@win_reclaimed[app]: 50246
+T 1796201903
+@win[app]: 114
+@pressure_win[app]: 19
+@win_scanned[app]: 101256
+@win_reclaimed[app]: 56117
+T 1796201904
+@win[app]: 119
+@pressure_win[app]: 34
+@win_scanned[app]: 125949
+@win_reclaimed[app]: 58278
+T 1796201905
+@win[app]: 106
+@pressure_win[app]: 23
+@win_scanned[app]: 91171
+@win_reclaimed[app]: 46231
+T 1796201906
+@win[app]: 95
+@pressure_win[app]: 16
+@win_scanned[app]: 102401
+@win_reclaimed[app]: 57304
+T 1796201907
+@win[app]: 118
+@pressure_win[app]: 32
+@win_scanned[app]: 128320
+@win_reclaimed[app]: 60714
+T 1796201908
+@win[app]: 103
+@pressure_win[app]: 17
+@win_scanned[app]: 97402
+@win_reclaimed[app]: 52206
+T 1796201909
+@win[app]: 121
+@pressure_win[app]: 33
+@win_scanned[app]: 124600
+@win_reclaimed[app]: 56885
+T 1796201910
+@win[app]: 103
+@pressure_win[app]: 20
+@win_scanned[app]: 89257
+@win_reclaimed[app]: 44219
+T 1796201911
+@win[app]: 132
+@pressure_win[app]: 20
+@win_scanned[app]: 104261
+@win_reclaimed[app]: 59193
+T 1796201912
+@win[app]: 114
+@pressure_win[app]: 20
+@win_scanned[app]: 93943
+@win_reclaimed[app]: 48840
+T 1796201913
+@win[app]: 109
+@pressure_win[app]: 24
+@win_scanned[app]: 88282
+@win_reclaimed[app]: 43400
+T 1796201914
+@win[app]: 127
+@pressure_win[app]: 24
+@win_scanned[app]: 125603
+@win_reclaimed[app]: 58089
+T 1796201915
+@win[app]: 122
+@pressure_win[app]: 19
+@win_scanned[app]: 108560
+@win_reclaimed[app]: 63496
+T 1796201916
+@win[app]: 113
+@pressure_win[app]: 32
+@win_scanned[app]: 127982
+@win_reclaimed[app]: 60368
+T 1796201917
+@win[app]: 138
+@pressure_win[app]: 27
+@win_scanned[app]: 124779
+@win_reclaimed[app]: 57307
+T 1796201918
+@win[app]: 122
+@pressure_win[app]: 17
+@win_scanned[app]: 102702
+@win_reclaimed[app]: 57665
+T 1796201919
+@win[app]: 147
+@pressure_win[app]: 26
+@win_scanned[app]: 134544
+@win_reclaimed[app]: 67035
+T 1796201920
+@win[app]: 141
+@pressure_win[app]: 27
+@win_scanned[app]: 124894
+@win_reclaimed[app]: 58253
+T 1796201921
+@win[app]: 137
+@pressure_win[app]: 19
+@win_scanned[app]: 108537
+@win_reclaimed[app]: 62660
+T 1796201922
+@win[app]: 124
+@pressure_win[app]: 24
+@win_scanned[app]: 122955
+@win_reclaimed[app]: 55289
+T 1796201923
+@win[app]: 126
+@pressure_win[app]: 18
+@win_scanned[app]: 100913
+@win_reclaimed[app]: 56006
+T 1796201924
+@win[app]: 36
+@pressure_win[app]: 16
+@win_scanned[app]: 33132
+@win_reclaimed[app]: 10639
+T 1796201925
+
+
+
+
+T 1796201926
+
+
+
+
+T 1796201927
+
+
+
+
+T 1796201928
+
+
+
+
+T 1796201929
+
+
+
+
+T 1796201930
+
+
+
+
+T 1796201931
+
+
+
+
+T 1796201932
+
+
+
+
+T 1796201933
+
+
+
+
+T 1796201934
+
+
+
+
+T 1796201935
+
+
+
+
+T 1796201936
+
+
+
+
+T 1796201937
+
+
+
+
+T 1796201938
+
+
+
+
+T 1796201939
+
+
+
+
+T 1796201940
+
+
+
+
+T 1796201941
+
+
+
+
+T 1796201942
+
+
+
+
+T 1796201943
+
+
+
+
+
+
+
+
+
+
+
+
+

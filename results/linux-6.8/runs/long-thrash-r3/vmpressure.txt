@@ -1,0 +1,425 @@
+Attaching 3 probes...
+T 1796204012
+
+
+
+
+T 1796204013
+
+
+
+
+T 1796204014
+
+
+
+
+T 1796204015
+
+
+
+
+T 1796204016
+
+
+
+
+T 1796204017
+
+
+
+
+T 1796204018
+
+
+
+
+T 1796204019
+
+
+
+
+T 1796204020
+
+
+
+
+T 1796204021
+
+
+
+
+T 1796204022
+
+
+
+
+T 1796204023
+
+
+
+
+T 1796204024
+
+
+
+
+T 1796204025
+
+
+
+
+T 1796204026
+
+
+
+
+T 1796204027
+
+
+
+
+T 1796204028
+
+
+
+
+T 1796204029
+
+
+
+
+T 1796204030
+
+
+
+
+T 1796204031
+
+
+
+
+T 1796204032
+
+
+
+
+T 1796204033
+
+
+
+
+T 1796204034
+
+
+
+
+T 1796204035
+
+
+
+
+T 1796204036
+
+
+
+
+T 1796204037
+
+
+
+
+T 1796204038
+
+
+
+
+T 1796204039
+
+
+
+
+T 1796204040
+
+
+
+
+T 1796204041
+
+
+
+
+T 1796204042
+
+
+
+
+T 1796204043
+
+
+
+
+T 1796204044
+
+
+
+
+T 1796204045
+
+
+
+
+T 1796204046
+
+
+
+
+T 1796204047
+
+
+
+
+T 1796204048
+@win[app]: 117
+@pressure_win[app]: 13
+@win_scanned[app]: 75348
+@win_reclaimed[app]: 54560
+T 1796204049
+@win[app]: 110
+@pressure_win[app]: 25
+@win_scanned[app]: 94485
+@win_reclaimed[app]: 51032
+T 1796204050
+@win[app]: 114
+@pressure_win[app]: 31
+@win_scanned[app]: 90217
+@win_reclaimed[app]: 45753
+T 1796204051
+@win[app]: 121
+@pressure_win[app]: 18
+@win_scanned[app]: 98197
+@win_reclaimed[app]: 53268
+T 1796204052
+@win[app]: 103
+@pressure_win[app]: 16
+@win_scanned[app]: 93086
+@win_reclaimed[app]: 47886
+T 1796204053
+@win[app]: 96
+@pressure_win[app]: 18
+@win_scanned[app]: 91356
+@win_reclaimed[app]: 46832
+T 1796204054
+@win[app]: 109
+@pressure_win[app]: 31
+@win_scanned[app]: 122817
+@win_reclaimed[app]: 55680
+T 1796204055
+@win[app]: 111
+@pressure_win[app]: 18
+@win_scanned[app]: 96851
+@win_reclaimed[app]: 51632
+T 1796204056
+@win[app]: 110
+@pressure_win[app]: 18
+@win_scanned[app]: 93884
+@win_reclaimed[app]: 48510
+T 1796204057
+@win[app]: 93
+@pressure_win[app]: 14
+@win_scanned[app]: 93238
+@win_reclaimed[app]: 48016
+T 1796204058
+@win[app]: 112
+@pressure_win[app]: 23
+@win_scanned[app]: 125461
+@win_reclaimed[app]: 57958
+T 1796204059
+@win[app]: 105
+@pressure_win[app]: 14
+@win_scanned[app]: 100387
+@win_reclaimed[app]: 55265
+T 1796204060
+@win[app]: 111
+@pressure_win[app]: 21
+@win_scanned[app]: 126908
+@win_reclaimed[app]: 59443
+T 1796204061
+@win[app]: 105
+@pressure_win[app]: 17
+@win_scanned[app]: 97661
+@win_reclaimed[app]: 52623
+T 1796204062
+@win[app]: 111
+@pressure_win[app]: 20
+@win_scanned[app]: 122515
+@win_reclaimed[app]: 54785
+T 1796204063
+@win[app]: 116
+@pressure_win[app]: 13
+@win_scanned[app]: 100253
+@win_reclaimed[app]: 55087
+T 1796204064
+@win[app]: 133
+@pressure_win[app]: 25
+@win_scanned[app]: 125866
+@win_reclaimed[app]: 57984
+T 1796204065
+@win[app]: 111
+@pressure_win[app]: 19
+@win_scanned[app]: 94463
+@win_reclaimed[app]: 49534
+T 1796204066
+@win[app]: 133
+@pressure_win[app]: 19
+@win_scanned[app]: 104540
+@win_reclaimed[app]: 59075
+T 1796204067
+@win[app]: 113
+@pressure_win[app]: 25
+@win_scanned[app]: 125802
+@win_reclaimed[app]: 57895
+T 1796204068
+@win[app]: 132
+@pressure_win[app]: 14
+@win_scanned[app]: 106051
+@win_reclaimed[app]: 60928
+T 1796204069
+@win[app]: 116
+@pressure_win[app]: 28
+@win_scanned[app]: 120694
+@win_reclaimed[app]: 53347
+T 1796204070
+@win[app]: 127
+@pressure_win[app]: 20
+@win_scanned[app]: 100078
+@win_reclaimed[app]: 55145
+T 1796204071
+@win[app]: 125
+@pressure_win[app]: 32
+@win_scanned[app]: 123878
+@win_reclaimed[app]: 55914
+T 1796204072
+@win[app]: 108
+@pressure_win[app]: 21
+@win_scanned[app]: 97161
+@win_reclaimed[app]: 52067
+T 1796204073
+@win[app]: 116
+@pressure_win[app]: 19
+@win_scanned[app]: 95654
+@win_reclaimed[app]: 50275
+T 1796204074
+@win[app]: 110
+@pressure_win[app]: 29
+@win_scanned[app]: 125355
+@win_reclaimed[app]: 58834
+T 1796204075
+@win[app]: 102
+@pressure_win[app]: 20
+@win_scanned[app]: 98578
+@win_reclaimed[app]: 53453
+T 1796204076
+@win[app]: 113
+@pressure_win[app]: 18
+@win_scanned[app]: 94333
+@win_reclaimed[app]: 49670
+T 1796204077
+@win[app]: 33
+@pressure_win[app]: 11
+@win_scanned[app]: 44799
+@win_reclaimed[app]: 22152
+T 1796204078
+
+
+
+
+T 1796204079
+
+
+
+
+T 1796204080
+
+
+
+
+T 1796204081
+
+
+
+
+T 1796204082
+
+
+
+
+T 1796204083
+
+
+
+
+T 1796204084
+
+
+
+
+T 1796204085
+
+
+
+
+T 1796204086
+
+
+
+
+T 1796204087
+
+
+
+
+T 1796204088
+
+
+
+
+T 1796204089
+
+
+
+
+T 1796204090
+
+
+
+
+T 1796204091
+
+
+
+
+T 1796204092
+
+
+
+
+T 1796204093
+
+
+
+
+T 1796204094
+
+
+
+
+
+
+
+
+
+
+
+
+

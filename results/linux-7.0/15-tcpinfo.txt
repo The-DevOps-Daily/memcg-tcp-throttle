@@ -1,0 +1,20 @@
+received 177209344 bytes
+--- ss -tni
+State      Recv-Q Send-Q Local Address:Port Peer Address:Port                 
+LISTEN     0      1            0.0.0.0:5299      0.0.0.0:*    
+	 cubic cwnd:10
+CLOSE-WAIT 0      0         10.135.0.8:5299  10.135.0.15:54380
+	 cubic wscale:9,9 rto:234 rtt:20.742/10.371 ato:40 mss:1448 pmtu:1500 rcvmss:1448 advmss:1448 cwnd:10 bytes_received:177209345 segs_out:817 segs_in:10935 data_segs_in:10933 send 5584804bps lastsnd:3602 lastrcv:507 lastack:507 pacing_rate 11169600bps delivered:1 app_limited rcv_rtt:21.125 rcv_space:3366048 rcv_ssthresh:15949311 minrtt:20.742 rcv_ooopack:1055 snd_wnd:64512 rcv_wnd:15949312
+--- flow.tcp_info
+{'tcpi_len': 256, 'rto': 234000, 'snd_mss': 1448, 'rcv_mss': 1448, 'unacked': 0, 'lost': 0, 'retrans': 0, 'pmtu': 1500, 'rcv_ssthresh': 15949311, 'rtt_us': 20742, 'snd_ssthresh': 2147483647, 'snd_cwnd': 10, 'advmss': 1448, 'rcv_rtt_us': 21125, 'rcv_space': 3366048, 'total_retrans': 0, 'notsent_bytes': 0, 'min_rtt_us': 20742, 'snd_wnd': 64512, 'rcv_wnd': 15949312, 'bytes_acked': 0, 'bytes_received': 177209345, 'rwnd_limited_us': 0, 'sndbuf_limited_us': 0, 'bytes_sent': 0, 'rcvbuf': 24022139, 'sndbuf': 87040}
+--- compare
+rcv_ssthresh    ss:   15949311  ours:   15949311  OK
+advmss          ss:       1448  ours:       1448  OK
+rcv_space       ss:    3366048  ours:    3366048  OK
+pmtu            ss:       1500  ours:       1500  OK
+rcv_mss         ss:       1448  ours:       1448  OK
+snd_cwnd        ss:         10  ours:         10  OK
+bytes_received  ss:  177209345  ours:  177209345  OK
+snd_wnd         ss:      64512  ours:      64512  OK
+rcv_wnd         ss:   15949312  ours:   15949312  OK
+RESULT PASS

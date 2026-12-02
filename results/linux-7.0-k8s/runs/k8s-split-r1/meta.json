@@ -1,0 +1,43 @@
+{
+ "run": "k8s-split-r1",
+ "config": "k8s-split",
+ "rep": 1,
+ "spec": {
+  "dir": "recv",
+  "pattern": "fetch",
+  "pod": "split"
+ },
+ "code": "d03a9d6763db1ca9",
+ "kernel": "7.0.0-43-generic",
+ "t0_epoch": 1796201913.2754192,
+ "flow_cg": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podbd483052_d1e0_4a1b_836c_1712f529d406.slice/cri-containerd-83f637a6e6ef6b9f1b979d2a0131ab3044722d3e90bc5729dc2be8df796fc1b2.scope",
+ "churn_cg": "/sys/fs/cgroup/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-podbd483052_d1e0_4a1b_836c_1712f529d406.slice/cri-containerd-3cf51f97cac842e93859f2be784c7ea2311dda002218b1a51f690dd3888c175b.scope",
+ "kubernetes": "v1.37.2+k3s1",
+ "traced": true,
+ "pod_phase": "Succeeded",
+ "limits": {
+  "flow": {
+   "memory.high": "max",
+   "memory.max": "134217728"
+  },
+  "flow_parent": {
+   "memory.high": "max",
+   "memory.max": "671088640"
+  },
+  "churn": {
+   "memory.high": "max",
+   "memory.max": "536870912"
+  },
+  "churn_parent": {
+   "memory.high": "max",
+   "memory.max": "671088640"
+  }
+ },
+ "exit": {
+  "containers": [
+   0,
+   0
+  ],
+  "peer": 0
+ }
+}

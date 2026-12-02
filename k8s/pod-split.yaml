@@ -1,0 +1,41 @@
+# Same pod, two containers: the flow in one, the thrash workload in the other,
+# each with its own memory.max. The pod cgroup's limit is the sum (640Mi).
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cgtcp-split
+  labels: {app: cgtcp}
+spec:
+  hostNetwork: true
+  restartPolicy: Never
+  containers:
+    - name: app
+      image: python:3.13-slim
+      command: ["python3", "/cgtcp/scripts/lib/flow.py", "fetch", "--host", "PEER_IP", "--port", "5201",
+                "--seconds", "60", "--out", "/out/flow.jsonl"]
+      resources:
+        requests: {memory: 128Mi, cpu: 100m}
+        limits: {memory: 128Mi}
+      volumeMounts:
+        - {name: code, mountPath: /cgtcp, readOnly: true}
+        - {name: out, mountPath: /out}
+    - name: worker
+      image: python:3.13-slim
+      command: ["/bin/sh", "-c"]
+      args:
+        - |
+          sleep 15
+          python3 /cgtcp/scripts/lib/churn.py anon --dir / --size-mib 400 --seconds 30 --out /out/churn0.jsonl &
+          python3 /cgtcp/scripts/lib/churn.py mmaphot --dir /fill --files 1 --seconds 30 --out /out/churn1.jsonl &
+          wait
+      resources:
+        requests: {memory: 512Mi, cpu: 100m}
+        limits: {memory: 512Mi}
+      volumeMounts:
+        - {name: code, mountPath: /cgtcp, readOnly: true}
+        - {name: fill, mountPath: /fill, readOnly: true}
+        - {name: out, mountPath: /out}
+  volumes:
+    - {name: code, hostPath: {path: /root/cgtcp}}
+    - {name: fill, hostPath: {path: /var/tmp/cgtcp/fill}}
+    - {name: out, hostPath: {path: OUT_DIR, type: DirectoryOrCreate}}

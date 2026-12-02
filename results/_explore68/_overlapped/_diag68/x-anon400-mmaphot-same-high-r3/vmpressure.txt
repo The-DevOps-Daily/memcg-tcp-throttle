@@ -1,0 +1,446 @@
+Attaching 3 probes...
+T 1796199321
+
+
+
+
+T 1796199322
+
+
+
+
+T 1796199323
+
+
+
+
+T 1796199324
+
+
+
+
+T 1796199325
+
+
+
+
+T 1796199326
+
+
+
+
+T 1796199327
+
+
+
+
+T 1796199328
+
+
+
+
+T 1796199329
+
+
+
+
+T 1796199330
+
+
+
+
+T 1796199331
+
+
+
+
+T 1796199332
+
+
+
+
+T 1796199333
+
+
+
+
+T 1796199334
+
+
+
+
+T 1796199335
+
+
+
+
+T 1796199336
+
+
+
+
+T 1796199337
+
+
+
+
+T 1796199338
+
+
+
+
+T 1796199339
+
+
+
+
+T 1796199340
+
+
+
+
+T 1796199341
+
+
+
+
+T 1796199342
+
+
+
+
+T 1796199343
+
+
+
+
+T 1796199344
+
+
+
+
+T 1796199345
+
+
+
+
+T 1796199346
+
+
+
+
+T 1796199347
+@win[fill]: 1
+
+@win_scanned[fill]: 13120
+@win_reclaimed[fill]: 13120
+T 1796199348
+
+
+
+
+T 1796199349
+
+
+
+
+T 1796199350
+
+
+
+
+T 1796199351
+
+
+
+
+T 1796199352
+
+
+
+
+T 1796199353
+
+
+
+
+T 1796199354
+
+
+
+
+T 1796199355
+
+
+
+
+T 1796199356
+@win[fill]: 4
+
+@win_scanned[fill]: 50944
+@win_reclaimed[fill]: 50944
+T 1796199357
+@win[fill]: 11
+
+@win_scanned[fill]: 124032
+@win_reclaimed[fill]: 124032
+T 1796199358
+
+
+
+
+T 1796199359
+
+
+
+
+T 1796199360
+
+
+
+
+T 1796199361
+
+
+
+
+T 1796199362
+
+
+
+
+T 1796199363
+
+
+
+
+T 1796199364
+
+
+
+
+T 1796199365
+
+
+
+
+T 1796199366
+@win[fill]: 1
+
+@win_scanned[fill]: 10240
+@win_reclaimed[fill]: 10240
+T 1796199367
+
+
+
+
+T 1796199368
+
+
+
+
+T 1796199369
+
+
+
+
+T 1796199370
+
+
+
+
+T 1796199371
+
+
+
+
+T 1796199372
+
+
+
+
+T 1796199373
+
+
+
+
+T 1796199374
+
+
+
+
+T 1796199375
+
+
+
+
+T 1796199376
+
+
+
+
+T 1796199377
+
+
+
+
+T 1796199378
+
+
+
+
+T 1796199379
+
+
+
+
+T 1796199380
+
+
+
+
+T 1796199381
+
+
+
+
+T 1796199382
+
+
+
+
+T 1796199383
+
+
+
+
+T 1796199384
+@win[fill]: 11
+
+@win_scanned[fill]: 102848
+@win_reclaimed[fill]: 102848
+T 1796199385
+@win[fill]: 14
+
+@win_scanned[fill]: 107904
+@win_reclaimed[fill]: 107904
+T 1796199386
+@win[fill]: 19
+
+@win_scanned[fill]: 113600
+@win_reclaimed[fill]: 113600
+T 1796199387
+@win[fill]: 13
+
+@win_scanned[fill]: 68544
+@win_reclaimed[fill]: 68544
+T 1796199388
+@win[fill]: 41
+
+@win_scanned[fill]: 169984
+@win_reclaimed[fill]: 169984
+T 1796199389
+@win[fwupd-refresh.service]: 1
+@win[systemd-resolved.service]: 1
+@win[ldconfig.service]: 1
+@win[fwupd.service]: 1
+@win[app]: 4
+@win[fill]: 50
+@pressure_win[systemd-resolved.service]: 1
+@win_scanned[ldconfig.service]: 576
+@win_scanned[systemd-resolved.service]: 586
+@win_scanned[fwupd.service]: 704
+@win_scanned[fwupd-refresh.service]: 704
+@win_scanned[app]: 63292
+@win_scanned[fill]: 90880
+@win_reclaimed[systemd-resolved.service]: 230
+@win_reclaimed[ldconfig.service]: 563
+@win_reclaimed[fwupd.service]: 704
+@win_reclaimed[fwupd-refresh.service]: 704
+@win_reclaimed[app]: 63291
+@win_reclaimed[fill]: 90880
+T 1796199390
+@win[cloud-final.service]: 1
+@win[fwupd.service]: 2
+@win[app]: 11
+@pressure_win[cloud-final.service]: 1
+@win_scanned[cloud-final.service]: 512
+@win_scanned[fwupd.service]: 1024
+@win_scanned[app]: 131648
+@win_reclaimed[cloud-final.service]: 0
+@win_reclaimed[fwupd.service]: 1024
+@win_reclaimed[app]: 131648
+T 1796199391
+@win[app]: 8
+
+@win_scanned[app]: 105344
+@win_reclaimed[app]: 105344
+T 1796199392
+@win[app]: 12
+
+@win_scanned[app]: 157248
+@win_reclaimed[app]: 157248
+T 1796199393
+@win[app]: 13
+
+@win_scanned[app]: 170304
+@win_reclaimed[app]: 170304
+T 1796199394
+@win[app]: 15
+
+@win_scanned[app]: 121536
+@win_reclaimed[app]: 121536
+T 1796199395
+@win[app]: 7
+
+@win_scanned[app]: 91328
+@win_reclaimed[app]: 91328
+T 1796199396
+@win[app]: 4
+
+@win_scanned[app]: 52160
+@win_reclaimed[app]: 52160
+T 1796199397
+@win[app]: 9
+
+@win_scanned[app]: 118528
+@win_reclaimed[app]: 118528
+T 1796199398
+@win[app]: 12
+
+@win_scanned[app]: 144960
+@win_reclaimed[app]: 144960
+T 1796199399
+@win[app]: 7
+
+@win_scanned[app]: 91712
+@win_reclaimed[app]: 91712
+T 1796199400
+@win[app]: 8
+
+@win_scanned[app]: 105152
+@win_reclaimed[app]: 105152
+T 1796199401
+@win[app]: 11
+
+@win_scanned[app]: 106240
+@win_reclaimed[app]: 106240
+T 1796199402
+@win[app]: 14
+
+@win_scanned[app]: 83008
+@win_reclaimed[app]: 83008
+T 1796199403
+@win[app]: 5
+
+@win_scanned[app]: 65536
+@win_reclaimed[app]: 65536
+
+
+
+
+
+
+@win[app]: 3
+@win_reclaimed[app]: 39232
+@win_scanned[app]: 39232

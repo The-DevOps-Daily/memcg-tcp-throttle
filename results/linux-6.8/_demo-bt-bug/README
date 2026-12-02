@@ -1,0 +1,1 @@
+Second demo: detect/sockpress.bt printed empty cgroup names under bpftrace 0.20 (a string kept in a variable came out empty inside if blocks), so its pressured/clamped lines were missing. Fixed in the script; replaced by 25-demo.txt from the fixed version.

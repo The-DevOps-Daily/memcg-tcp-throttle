@@ -1,0 +1,34 @@
+{
+ "run": "x-mmaphot-write-same-high-r1",
+ "config": "x-mmaphot-write-same-high",
+ "rep": 1,
+ "spec": {
+  "dir": "recv",
+  "where": "same",
+  "churn": "mmaphot+write",
+  "limit": [
+   "memory.high",
+   536870912
+  ],
+  "hot_files": 1
+ },
+ "code": "a0d95702dbaf336d",
+ "kernel": "7.0.0-43-generic",
+ "t0_epoch": 1796198924.2853193,
+ "churn_started_t": 15.013655185699463,
+ "churn_start": 15,
+ "churn_seconds": 30,
+ "seconds": 60,
+ "flow_cg": "/sys/fs/cgroup/cgtcp/run/app",
+ "churn_cg": "/sys/fs/cgroup/cgtcp/run/app",
+ "tcp_rmem": "4096\t131072\t30582720",
+ "lru_gen": "0x0007",
+ "exit": {
+  "flow": 0,
+  "peer": 0,
+  "churn": [
+   0,
+   0
+  ]
+ }
+}

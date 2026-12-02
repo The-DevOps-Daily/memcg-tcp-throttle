@@ -1,0 +1,56 @@
+#!/usr/bin/env bpftrace
+/*
+ * Replays the kernel's socket-pressure decision from vmpressure()'s arguments.
+ * For every non-root memory cgroup it sums scanned and reclaimed pages per
+ * 512-page window (vmpressure_win = SWAP_CLUSTER_MAX * 16), computes the level
+ * with the same integer math as vmpressure_calc_level(), and counts the windows
+ * at medium or above (pressure >= 60), which are the ones that set
+ * memcg->socket_pressure for the next second.
+ *
+ * Argument order is vmpressure(gfp, memcg, tree, scanned, reclaimed), as in
+ * Linux 4.5 to 7.1. Linux 7.2 adds an order argument after gfp and skips
+ * socket pressure for order > 3, so this script needs changes there.
+ * Prints once a second: windows, pressure windows and the pages in them, per cgroup.
+ */
+kprobe:vmpressure
+/ arg2 == 0 && (arg0 & 0xca) && arg3 > 0 /
+{
+	$memcg = (struct mem_cgroup *)arg1;
+	if ($memcg == 0 || $memcg->css.cgroup->level == 0) {
+		return;
+	}
+	$k = (uint64)arg1;
+	@name[$k] = str($memcg->css.cgroup->kn->name);
+	@s[$k] += arg3;
+	@r[$k] += arg4;
+	if (@s[$k] >= 512) {
+		$s = @s[$k];
+		$r = @r[$k];
+		@s[$k] = 0;
+		@r[$k] = 0;
+		$p = (uint64)0;
+		if ($r < $s) {
+			$scale = $s + $r;
+			$p = $scale - ($r * $scale / $s);
+			$p = $p * 100 / $scale;
+		}
+		@win[@name[$k]] = count();
+		@win_scanned[@name[$k]] = sum($s);
+		@win_reclaimed[@name[$k]] = sum($r);
+		if ($p >= 60) {
+			@pressure_win[@name[$k]] = count();
+		}
+	}
+}
+
+interval:s:1
+{
+	time("T %s\n");
+	print(@win); print(@pressure_win); print(@win_scanned); print(@win_reclaimed);
+	clear(@win); clear(@pressure_win); clear(@win_scanned); clear(@win_reclaimed);
+}
+
+END
+{
+	clear(@name); clear(@s); clear(@r);
+}

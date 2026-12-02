@@ -1,0 +1,426 @@
+Attaching 3 probes...
+T 1796199348
+
+
+
+
+T 1796199349
+
+
+
+
+T 1796199350
+
+
+
+
+T 1796199351
+
+
+
+
+T 1796199352
+
+
+
+
+T 1796199353
+
+
+
+
+T 1796199354
+
+
+
+
+T 1796199355
+
+
+
+
+T 1796199356
+@win[fill]: 4
+
+@win_scanned[fill]: 50944
+@win_reclaimed[fill]: 50944
+T 1796199357
+@win[fill]: 11
+
+@win_scanned[fill]: 124032
+@win_reclaimed[fill]: 124032
+T 1796199358
+
+
+
+
+T 1796199359
+
+
+
+
+T 1796199360
+
+
+
+
+T 1796199361
+
+
+
+
+T 1796199362
+
+
+
+
+T 1796199363
+
+
+
+
+T 1796199364
+
+
+
+
+T 1796199366
+@win[fill]: 1
+
+@win_scanned[fill]: 10240
+@win_reclaimed[fill]: 10240
+T 1796199367
+
+
+
+
+T 1796199368
+
+
+
+
+T 1796199369
+
+
+
+
+T 1796199370
+
+
+
+
+T 1796199371
+
+
+
+
+T 1796199372
+
+
+
+
+T 1796199373
+
+
+
+
+T 1796199374
+
+
+
+
+T 1796199375
+
+
+
+
+T 1796199376
+
+
+
+
+T 1796199377
+
+
+
+
+T 1796199378
+
+
+
+
+T 1796199379
+
+
+
+
+T 1796199380
+
+
+
+
+T 1796199381
+
+
+
+
+T 1796199382
+
+
+
+
+T 1796199383
+
+
+
+
+T 1796199384
+@win[fill]: 11
+
+@win_scanned[fill]: 102848
+@win_reclaimed[fill]: 102848
+T 1796199385
+@win[fill]: 15
+
+@win_scanned[fill]: 114752
+@win_reclaimed[fill]: 114752
+T 1796199386
+@win[fill]: 18
+
+@win_scanned[fill]: 106752
+@win_reclaimed[fill]: 106752
+T 1796199388
+@win[fill]: 56
+
+@win_scanned[fill]: 242688
+@win_reclaimed[fill]: 242688
+T 1796199389
+@win[systemd-resolved.service]: 1
+@win[ldconfig.service]: 1
+@win[fwupd.service]: 1
+@win[fwupd-refresh.service]: 1
+@win[app]: 4
+@win[fill]: 48
+@pressure_win[systemd-resolved.service]: 1
+@win_scanned[ldconfig.service]: 576
+@win_scanned[systemd-resolved.service]: 586
+@win_scanned[fwupd.service]: 704
+@win_scanned[fwupd-refresh.service]: 704
+@win_scanned[app]: 63228
+@win_scanned[fill]: 86720
+@win_reclaimed[systemd-resolved.service]: 230
+@win_reclaimed[ldconfig.service]: 563
+@win_reclaimed[fwupd.service]: 704
+@win_reclaimed[fwupd-refresh.service]: 704
+@win_reclaimed[app]: 63227
+@win_reclaimed[fill]: 86720
+T 1796199390
+@win[cloud-final.service]: 1
+@win[fwupd.service]: 2
+@win[app]: 11
+@pressure_win[cloud-final.service]: 1
+@win_scanned[cloud-final.service]: 512
+@win_scanned[fwupd.service]: 1024
+@win_scanned[app]: 131648
+@win_reclaimed[cloud-final.service]: 0
+@win_reclaimed[fwupd.service]: 1024
+@win_reclaimed[app]: 131648
+T 1796199391
+@win[app]: 8
+
+@win_scanned[app]: 105344
+@win_reclaimed[app]: 105344
+T 1796199392
+@win[app]: 12
+
+@win_scanned[app]: 157248
+@win_reclaimed[app]: 157248
+T 1796199393
+@win[app]: 13
+
+@win_scanned[app]: 170304
+@win_reclaimed[app]: 170304
+T 1796199394
+@win[app]: 15
+
+@win_scanned[app]: 121536
+@win_reclaimed[app]: 121536
+T 1796199395
+@win[app]: 8
+
+@win_scanned[app]: 104384
+@win_reclaimed[app]: 104384
+T 1796199396
+@win[app]: 4
+
+@win_scanned[app]: 52224
+@win_reclaimed[app]: 52224
+T 1796199397
+@win[app]: 10
+
+@win_scanned[app]: 118656
+@win_reclaimed[app]: 118656
+T 1796199398
+@win[app]: 12
+
+@win_scanned[app]: 144832
+@win_reclaimed[app]: 144832
+T 1796199399
+@win[app]: 7
+
+@win_scanned[app]: 91776
+@win_reclaimed[app]: 91776
+T 1796199400
+@win[app]: 7
+
+@win_scanned[app]: 92032
+@win_reclaimed[app]: 92032
+T 1796199401
+@win[app]: 11
+
+@win_scanned[app]: 106240
+@win_reclaimed[app]: 106240
+T 1796199402
+@win[app]: 14
+
+@win_scanned[app]: 83008
+@win_reclaimed[app]: 83008
+T 1796199403
+@win[app]: 5
+
+@win_scanned[app]: 65536
+@win_reclaimed[app]: 65536
+T 1796199404
+@win[app]: 7
+
+@win_scanned[app]: 91584
+@win_reclaimed[app]: 91584
+T 1796199405
+@win[app]: 6
+
+@win_scanned[app]: 79616
+@win_reclaimed[app]: 79616
+T 1796199406
+@win[app]: 5
+
+@win_scanned[app]: 66112
+@win_reclaimed[app]: 66112
+T 1796199407
+
+
+
+
+T 1796199408
+
+
+
+
+T 1796199409
+
+
+
+
+T 1796199410
+
+
+
+
+T 1796199411
+
+
+
+
+T 1796199412
+
+
+
+
+T 1796199413
+
+
+
+
+T 1796199414
+
+
+
+
+T 1796199415
+
+
+
+
+T 1796199416
+
+
+
+
+T 1796199417
+
+
+
+
+T 1796199418
+
+
+
+
+T 1796199419
+
+
+
+
+T 1796199420
+
+
+
+
+T 1796199421
+
+
+
+
+T 1796199422
+
+
+
+
+T 1796199423
+
+
+
+
+T 1796199424
+
+
+
+
+T 1796199425
+
+
+
+
+T 1796199426
+
+
+
+
+T 1796199427
+
+
+
+
+T 1796199428
+
+
+
+
+
+
+
+
+
+
+
+
+

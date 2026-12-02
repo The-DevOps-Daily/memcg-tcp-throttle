@@ -1,0 +1,538 @@
+Attaching 3 probes...
+T 1796203638
+
+
+
+
+T 1796203639
+
+
+
+
+T 1796203640
+
+
+
+
+T 1796203641
+
+
+
+
+T 1796203642
+
+
+
+
+T 1796203643
+
+
+
+
+T 1796203644
+
+
+
+
+T 1796203645
+
+
+
+
+T 1796203646
+
+
+
+
+T 1796203647
+
+
+
+
+T 1796203648
+
+
+
+
+T 1796203649
+
+
+
+
+T 1796203650
+
+
+
+
+T 1796203651
+
+
+
+
+T 1796203652
+
+
+
+
+T 1796203653
+
+
+
+
+T 1796203654
+
+
+
+
+T 1796203655
+
+
+
+
+T 1796203656
+
+
+
+
+T 1796203657
+
+
+
+
+T 1796203658
+
+
+
+
+T 1796203659
+
+
+
+
+T 1796203660
+
+
+
+
+T 1796203661
+
+
+
+
+T 1796203662
+
+
+
+
+T 1796203663
+
+
+
+
+T 1796203664
+
+
+
+
+T 1796203665
+
+
+
+
+T 1796203666
+
+
+
+
+T 1796203667
+
+
+
+
+T 1796203668
+
+
+
+
+T 1796203669
+
+
+
+
+T 1796203670
+
+
+
+
+T 1796203671
+
+
+
+
+T 1796203672
+
+
+
+
+T 1796203673
+
+
+
+
+T 1796203674
+
+
+
+
+T 1796203675
+@win[app]: 2
+@win[session-556.scope]: 2
+@win[fill]: 7
+
+@win_scanned[session-556.scope]: 2125
+@win_scanned[app]: 2784
+@win_scanned[fill]: 87744
+@win_reclaimed[session-556.scope]: 2120
+@win_reclaimed[app]: 2768
+@win_reclaimed[fill]: 87744
+T 1796203676
+@win[app]: 8
+@win[fill]: 8
+
+@win_scanned[app]: 17664
+@win_scanned[fill]: 89408
+@win_reclaimed[app]: 17664
+@win_reclaimed[fill]: 89408
+T 1796203677
+@win[app]: 10
+@win[fill]: 10
+
+@win_scanned[app]: 36228
+@win_scanned[fill]: 97280
+@win_reclaimed[app]: 36220
+@win_reclaimed[fill]: 97280
+T 1796203678
+@win[app]: 8
+@win[fill]: 8
+
+@win_scanned[app]: 38912
+@win_scanned[fill]: 67584
+@win_reclaimed[app]: 38912
+@win_reclaimed[fill]: 67584
+T 1796203679
+@win[app]: 7
+@win[fill]: 7
+
+@win_scanned[app]: 40384
+@win_scanned[fill]: 52672
+@win_reclaimed[app]: 40384
+@win_reclaimed[fill]: 52672
+T 1796203680
+@win[app]: 9
+@win[fill]: 9
+
+@win_scanned[app]: 59584
+@win_scanned[fill]: 59840
+@win_reclaimed[app]: 59584
+@win_reclaimed[fill]: 59840
+T 1796203681
+@win[app]: 6
+@win[fill]: 6
+
+@win_scanned[fill]: 40128
+@win_scanned[app]: 51328
+@win_reclaimed[fill]: 40128
+@win_reclaimed[app]: 51328
+T 1796203682
+@win[app]: 9
+@win[fill]: 9
+
+@win_scanned[fill]: 46848
+@win_scanned[app]: 72392
+@win_reclaimed[fill]: 46848
+@win_reclaimed[app]: 72376
+T 1796203683
+@win[app]: 7
+@win[fill]: 7
+
+@win_scanned[fill]: 32256
+@win_scanned[app]: 60296
+@win_reclaimed[fill]: 32256
+@win_reclaimed[app]: 60280
+T 1796203684
+@win[app]: 8
+@win[fill]: 8
+
+@win_scanned[fill]: 32576
+@win_scanned[app]: 72964
+@win_reclaimed[fill]: 32576
+@win_reclaimed[app]: 72956
+T 1796203685
+@win[app]: 9
+@win[fill]: 9
+
+@win_scanned[fill]: 35584
+@win_scanned[app]: 95754
+@win_reclaimed[fill]: 35584
+@win_reclaimed[app]: 95734
+T 1796203686
+@win[app]: 6
+@win[fill]: 6
+
+@win_scanned[fill]: 18880
+@win_scanned[app]: 60164
+@win_reclaimed[fill]: 18880
+@win_reclaimed[app]: 60156
+T 1796203687
+@win[app]: 9
+@win[fill]: 9
+
+@win_scanned[fill]: 25216
+@win_scanned[app]: 93448
+@win_reclaimed[fill]: 25216
+@win_reclaimed[app]: 93432
+T 1796203688
+@win[app]: 6
+@win[fill]: 6
+
+@win_scanned[fill]: 14912
+@win_scanned[app]: 63880
+@win_reclaimed[fill]: 14912
+@win_reclaimed[app]: 63864
+T 1796203689
+@win[app]: 9
+@win[fill]: 9
+
+@win_scanned[fill]: 20032
+@win_scanned[app]: 98372
+@win_reclaimed[fill]: 20032
+@win_reclaimed[app]: 98364
+T 1796203690
+@win[app]: 4
+@win[fill]: 5
+
+@win_scanned[fill]: 9984
+@win_scanned[app]: 44352
+@win_reclaimed[fill]: 9984
+@win_reclaimed[app]: 44352
+T 1796203691
+@win[fill]: 9
+@win[app]: 10
+
+@win_scanned[fill]: 16064
+@win_scanned[app]: 113414
+@win_reclaimed[fill]: 16064
+@win_reclaimed[app]: 113402
+T 1796203692
+@win[app]: 2
+@win[fill]: 2
+
+@win_scanned[fill]: 3264
+@win_scanned[app]: 22848
+@win_reclaimed[fill]: 3264
+@win_reclaimed[app]: 22848
+T 1796203693
+@win[app]: 3
+@win[fill]: 3
+
+@win_scanned[fill]: 4736
+@win_scanned[app]: 34560
+@win_reclaimed[fill]: 4736
+@win_reclaimed[app]: 34560
+T 1796203694
+@win[app]: 3
+@win[fill]: 3
+
+@win_scanned[fill]: 4544
+@win_scanned[app]: 34752
+@win_reclaimed[fill]: 4544
+@win_reclaimed[app]: 34752
+T 1796203695
+@win[app]: 4
+@win[fill]: 4
+
+@win_scanned[fill]: 5696
+@win_scanned[app]: 46592
+@win_reclaimed[fill]: 5696
+@win_reclaimed[app]: 46592
+T 1796203696
+@win[app]: 5
+@win[fill]: 5
+
+@win_scanned[fill]: 6592
+@win_scanned[app]: 59008
+@win_reclaimed[fill]: 6592
+@win_reclaimed[app]: 59008
+T 1796203697
+@win[app]: 5
+@win[fill]: 5
+
+@win_scanned[fill]: 6208
+@win_scanned[app]: 59328
+@win_reclaimed[fill]: 6208
+@win_reclaimed[app]: 59328
+T 1796203698
+@win[app]: 4
+@win[fill]: 4
+
+@win_scanned[fill]: 4608
+@win_scanned[app]: 47872
+@win_reclaimed[fill]: 4608
+@win_reclaimed[app]: 47872
+T 1796203699
+@win[app]: 7
+@win[fill]: 7
+
+@win_scanned[fill]: 7360
+@win_scanned[app]: 84416
+@win_reclaimed[fill]: 7360
+@win_reclaimed[app]: 84416
+T 1796203700
+@win[app]: 5
+@win[fill]: 5
+
+@win_scanned[fill]: 4800
+@win_scanned[app]: 60672
+@win_reclaimed[fill]: 4800
+@win_reclaimed[app]: 60672
+T 1796203701
+@win[app]: 6
+@win[fill]: 6
+
+@win_scanned[fill]: 5248
+@win_scanned[app]: 73152
+@win_reclaimed[fill]: 5248
+@win_reclaimed[app]: 73152
+T 1796203702
+@win[app]: 6
+@win[fill]: 6
+
+@win_scanned[fill]: 4800
+@win_scanned[app]: 73920
+@win_reclaimed[fill]: 4800
+@win_reclaimed[app]: 73920
+T 1796203703
+@win[app]: 6
+@win[fill]: 6
+
+@win_scanned[fill]: 4416
+@win_scanned[app]: 74240
+@win_reclaimed[fill]: 4416
+@win_reclaimed[app]: 74240
+T 1796203704
+@win[app]: 9
+@win[fill]: 9
+
+@win_scanned[fill]: 5888
+@win_scanned[app]: 111936
+@win_reclaimed[fill]: 5888
+@win_reclaimed[app]: 111936
+T 1796203705
+
+
+
+
+T 1796203706
+
+
+
+
+T 1796203707
+
+
+
+
+T 1796203708
+
+
+
+
+T 1796203709
+
+
+
+
+T 1796203710
+
+
+
+
+T 1796203711
+
+
+
+
+T 1796203712
+
+
+
+
+T 1796203713
+
+
+
+
+T 1796203714
+
+
+
+
+T 1796203715
+
+
+
+
+T 1796203716
+
+
+
+
+T 1796203717
+
+
+
+
+T 1796203718
+
+
+
+
+T 1796203719
+
+
+
+
+T 1796203720
+
+
+
+
+T 1796203721
+
+
+
+
+T 1796203722
+
+
+
+
+T 1796203723
+
+
+
+
+T 1796203724
+
+
+
+
+
+
+
+
+
+
+
+
+

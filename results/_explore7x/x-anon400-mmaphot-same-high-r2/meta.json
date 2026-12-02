@@ -1,0 +1,35 @@
+{
+ "run": "x-anon400-mmaphot-same-high-r2",
+ "config": "x-anon400-mmaphot-same-high",
+ "rep": 2,
+ "spec": {
+  "dir": "recv",
+  "where": "same",
+  "churn": "anon400+mmaphot",
+  "limit": [
+   "memory.high",
+   536870912
+  ],
+  "hot_files": 1
+ },
+ "code": "a43201f47c55241c",
+ "kernel": "7.0.0-43-generic",
+ "t0_epoch": 1796199154.036387,
+ "churn_started_t": 15.01820707321167,
+ "churn_start": 15,
+ "churn_seconds": 30,
+ "seconds": 60,
+ "flow_cg": "/sys/fs/cgroup/cgtcp/run/app",
+ "churn_cg": "/sys/fs/cgroup/cgtcp/run/app",
+ "tcp_rmem": "4096\t131072\t30582720",
+ "lru_gen": "0x0007",
+ "traced": true,
+ "exit": {
+  "flow": 0,
+  "peer": 0,
+  "churn": [
+   0,
+   0
+  ]
+ }
+}
