@@ -148,7 +148,8 @@ def run_summary(rdir):
             churn_bytes += sum(r["total_bytes"] for r in rs if r.get("kind") == "end")
     out["churn_gb"] = round(churn_bytes / 1e9, 2)
     vp = find(rdir, "vmpressure.txt")
-    out["vmp_ok"] = bool(vp) and "Attach" in open(vp).read(200)
+    # a trace counts only if it attached and printed at least one report
+    out["vmp_ok"] = bool(vp) and "Attach" in open(vp).read(200) and "\nT " in open(vp).read()
     if vp:
         secs = parse_vmpressure(vp, meta["t0_epoch"])
         names = {os.path.basename(meta["flow_cg"]), os.path.basename(meta["churn_cg"])}
